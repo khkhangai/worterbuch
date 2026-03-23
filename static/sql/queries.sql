@@ -186,6 +186,36 @@ SELECT json_object(
     )
 );
 
+-- name: list-admin-headwords
+-- Dictionary headwords: entries with at least one outgoing relation.
+-- $1: lang code (empty = all languages)
+SELECT e.id, e.lang, e.initial, e.content
+FROM entries e
+WHERE EXISTS (SELECT 1 FROM relations r WHERE r.from_id = e.id)
+  AND e.status != 'disabled'
+  AND ($1 = '' OR e.lang = $1)
+ORDER BY e.lang ASC, e.initial ASC, e.content ASC;
+
+-- name: list-admin-with-translations
+-- Head entry plus one related definition per row (one row per relation).
+-- $1: head entry lang (empty = all), $2: definition lang (empty = all)
+SELECT
+    e.id AS head_id,
+    e.lang AS head_lang,
+    e.initial AS head_initial,
+    e.content AS head_content,
+    t.id AS def_id,
+    t.lang AS def_lang,
+    t.content AS def_content,
+    r.weight AS rel_weight
+FROM entries e
+INNER JOIN relations r ON r.from_id = e.id AND r.status != 'disabled'
+INNER JOIN entries t ON t.id = r.to_id AND t.status != 'disabled'
+WHERE e.status != 'disabled'
+  AND ($1 = '' OR e.lang = $1)
+  AND ($2 = '' OR t.lang = $2)
+ORDER BY e.lang ASC, e.initial ASC, e.content ASC, r.weight ASC;
+
 -- name: get-pending-entries
 SELECT e.*, JSON_ARRAY_LENGTH(e.content) AS content_length, COUNT(*) OVER() AS total FROM entries e
     WHERE e.id IN (

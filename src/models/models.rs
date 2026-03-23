@@ -266,6 +266,28 @@ pub struct Stats {
     pub languages: HashMap<String, i64>,
 }
 
+/// Headword row for admin dashboard (minimal fields).
+#[derive(Debug, Clone, Serialize, FromRow)]
+pub struct AdminHeadword {
+    pub id: i64,
+    pub lang: String,
+    pub initial: String,
+    pub content: StringArray,
+}
+
+/// Head entry with one linked definition (translation) for admin list.
+#[derive(Debug, Clone, Serialize, FromRow)]
+pub struct AdminTranslationRow {
+    pub head_id: i64,
+    pub head_lang: String,
+    pub head_initial: String,
+    pub head_content: StringArray,
+    pub def_id: i64,
+    pub def_lang: String,
+    pub def_content: StringArray,
+    pub rel_weight: f64,
+}
+
 /// Public comment/suggestion.
 #[derive(Debug, Clone, Serialize, Deserialize, FromRow)]
 pub struct Comment {

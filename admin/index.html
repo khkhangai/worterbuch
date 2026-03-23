@@ -3,21 +3,21 @@
 {% block content %}
 <section x-data="homeComponent()" x-init="onLoad">
     <hgroup>
-        <h2>Dashboard</h2>
+        <h2>Самбар</h2>
     </hgroup>
 
     <template x-if="stats">
         <div class="row">
             <article class="card stat-card col col-4">
                 <data x-text="formatNumber(stats.entries)"></data>
-                <small>Entries</small>
+                <small>Оруулга</small>
             </article>
             <article class="card stat-card col col-4">
                 <data x-text="formatNumber(stats.relations)"></data>
-                <small>Definitions</small>
+                <small>Тодорхойлолт</small>
             </article>
             <article class="card col col-4">
-                <header>Languages</header>
+                <header>Хэлнүүд</header>
                 <table role="grid">
                     <tbody>
                         <template x-for="[l, num] in Object.entries(stats.languages)" :key="l">
@@ -30,6 +30,43 @@
                 </table>
             </article>
         </div>
+    </template>
+
+    <template x-if="headwords && headwords.length > 0">
+        <article class="card admin-headwords">
+            <header>
+                <h3>Бүх гарын үгс</h3>
+                <p class="secondary" style="margin:0;font-size:0.9rem;">Толь бичгийн үндсэн оруулга (тодорхойлолттой). Дараалал: хэл, эхний үсэг.</p>
+            </header>
+            <div class="admin-headwords-scroll">
+                <table class="admin-headwords-table" role="grid">
+                    <thead>
+                        <tr>
+                            <th scope="col">Дугаар</th>
+                            <th scope="col">Хэл</th>
+                            <th scope="col">Эх үсэг</th>
+                            <th scope="col">Үг</th>
+                            <th scope="col"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template x-for="w in headwords" :key="w.id">
+                            <tr>
+                                <td x-text="w.id"></td>
+                                <td x-text="$root.config.languages[w.lang] ? $root.config.languages[w.lang].name : w.lang"></td>
+                                <td x-text="w.initial"></td>
+                                <td>
+                                    <template x-for="(part, idx) in w.content" :key="idx">
+                                        <span><span x-text="part"></span><span x-show="idx < w.content.length - 1">, </span></span>
+                                    </template>
+                                </td>
+                                <td><a class="button outline small" :href="'/admin/search?id=' + w.id">Засах</a></td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </article>
     </template>
 </section>
 {% endblock %}

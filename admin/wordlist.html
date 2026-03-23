@@ -1,0 +1,80 @@
+{% extends "admin/base.html" %}
+
+{% block content %}
+<section x-data="wordlistComponent()" x-init="onLoad" class="wordlist-page">
+    <hgroup>
+        <h2>Орчуулгын жагсаалт</h2>
+        <p class="secondary" style="margin:0 0 var(--space-4) 0; max-width: 42rem;">
+            Толь бичгийн эх үг болон түүнд холбогдсон орчуулга (тодорхойлолт) мөр бүрт нэг мөрөөр харагдана. Олон тодорхойлолттой үг олон мөр болно.
+        </p>
+    </hgroup>
+
+    <div class="row group wordlist-filters" style="flex-wrap: wrap; gap: var(--space-4); margin-bottom: var(--space-4); align-items: flex-end;">
+        <label class="col" style="min-width: 10rem;">
+            Эх хэл
+            <select x-model="headLang" @change="refresh()">
+                <option value="">Бүгд</option>
+                <template x-for="[id, l] in Object.entries($root.config.languages || {})" :key="id">
+                    <option :value="id" x-text="l.name"></option>
+                </template>
+            </select>
+        </label>
+        <label class="col" style="min-width: 10rem;">
+            Орчуулгын хэл
+            <select x-model="defLang" @change="refresh()">
+                <option value="">Бүгд</option>
+                <template x-for="[id, l] in Object.entries($root.config.languages || {})" :key="id">
+                    <option :value="id" x-text="l.name"></option>
+                </template>
+            </select>
+        </label>
+        <button type="button" class="outline secondary" @click="refresh()">Сэргээх</button>
+    </div>
+
+    <template x-if="loading['entries.translations'] === true">
+        <div class="spinner"></div>
+    </template>
+
+    <template x-if="loading['entries.translations'] !== true && rows && rows.length > 0">
+        <article class="card admin-headwords">
+            <div class="admin-headwords-scroll">
+                <table class="admin-headwords-table" role="grid">
+                    <thead>
+                        <tr>
+                            <th scope="col">Эх үг</th>
+                            <th scope="col">Орчуулга</th>
+                            <th scope="col"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template x-for="row in rows" :key="row.head_id + '-' + row.def_id + '-' + row.rel_weight">
+                            <tr>
+                                <td>
+                                    <span class="tag secondary" style="margin-right:0.35rem;" x-text="$root.config.languages[row.head_lang] ? $root.config.languages[row.head_lang].name : row.head_lang"></span>
+                                    <template x-for="(part, idx) in row.head_content" :key="'h'+idx">
+                                        <span><span x-text="part"></span><span x-show="idx < row.head_content.length - 1">, </span></span>
+                                    </template>
+                                </td>
+                                <td>
+                                    <span class="tag secondary" style="margin-right:0.35rem;" x-text="$root.config.languages[row.def_lang] ? $root.config.languages[row.def_lang].name : row.def_lang"></span>
+                                    <template x-for="(part, idx) in row.def_content" :key="'d'+idx">
+                                        <span><span x-text="part"></span><span x-show="idx < row.def_content.length - 1">, </span></span>
+                                    </template>
+                                </td>
+                                <td class="wordlist-actions">
+                                    <a class="button outline small" :href="'/admin/search?id=' + row.head_id">Эх засах</a>
+                                    <a class="button outline small" :href="'/admin/search?id=' + row.def_id">Орчуулга засах</a>
+                                </td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+    </template>
+
+    <template x-if="loading['entries.translations'] !== true && (!rows || rows.length === 0)">
+        <p class="secondary">Илэрц алга. Шүүлтүүр эсвэл өгөгдлийн санг шалгана уу.</p>
+    </template>
+</section>
+{% endblock %}

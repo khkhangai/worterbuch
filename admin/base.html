@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="mn" data-theme="light">
 <head>
-	<title>{{ title }}{% if title %} |{% endif %} DictPress</title>
+	<title>{{ title }}{% if title %} |{% endif %} Munkhtsetseg Bagsh</title>
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<link rel="stylesheet" href="/admin/static/oat.min.css?v={{ asset_ver }}">
@@ -24,41 +24,42 @@
 <template x-if="ready">
 	<div data-sidebar-layout>
 		<nav data-topnav>
-			<button data-sidebar-toggle aria-label="Toggle menu" class="outline small">☰</button>
-			<strong>DictPress</strong>
+			<button data-sidebar-toggle aria-label="Цэс нээх, хаах" class="outline small">☰</button>
+			<strong>Munkhtsetseg Bagsh</strong>
 		</nav>
 		<aside data-sidebar>
 			<header class="logo">
 				<a href="/admin">
-					<!-- <img src="/admin/static/logo.svg?v={{ asset_ver }}" alt="DictPress" /> -->
+					<!-- <img src="/admin/static/logo.svg?v={{ asset_ver }}" alt="Munkhtsetseg Bagsh" /> -->
 				</a>
 			</header>
 
 			<nav>
 				<ul>
-					<li><a href="/admin"><img class="icon icon-primary" src="/admin/static/home.svg?v={{ asset_ver }}" alt="" /> Dashboard</a></li>
-					<li><a href="#" @click.prevent="onNewEntry"><img class="icon icon-primary" src="/admin/static/add.svg?v={{ asset_ver }}" alt="" /> New Entry</a></li>
-					<li><a href="/admin/pending"><img class="icon icon-primary" src="/admin/static/list.svg?v={{ asset_ver }}" alt="" /> Pending</a></li>
+					<li><a href="/admin"><img class="icon icon-primary" src="/admin/static/home.svg?v={{ asset_ver }}" alt="" /> Самбар</a></li>
+					<li><a href="#" @click.prevent="onNewEntry"><img class="icon icon-primary" src="/admin/static/add.svg?v={{ asset_ver }}" alt="" /> Шинэ оруулга</a></li>
+					<li><a href="/admin/pending"><img class="icon icon-primary" src="/admin/static/list.svg?v={{ asset_ver }}" alt="" /> Хүлээгдэж буй</a></li>
+					<li><a href="/admin/wordlist"><img class="icon icon-primary" src="/admin/static/link.svg?v={{ asset_ver }}" alt="" /> Орчуулгын жагсаалт</a></li>
 				</ul>
 			</nav>
 
 			<footer>
-				<small><a href="https://dict.press">DictPress</a> <span x-text="config.version"></span></small>
+				<small>Munkhtsetseg Bagsh <span x-text="config.version"></span></small>
 			</footer>
 		</aside>
 
 		<main class="admin-main">
-			<nav aria-label="Search" class="admin-search">
+			<nav aria-label="Хайлт" class="admin-search">
 				<form role="search" action="/admin/search" x-data="searchFormComponent()" @submit="onSearch">
 					<fieldset class="group">
-						<select name="from_lang" x-model="fromLang" aria-label="Language">
-							<option value="*id">ID</option>
+						<select name="from_lang" x-model="fromLang" aria-label="Хэл">
+							<option value="*id">Хэл</option>
 							<template x-for="[id, l] in Object.entries(config.languages)" :key="id">
 								<option :value="id" x-text="l.name" x-bind:selected="id === fromLang"></option>
 							</template>
 						</select>
-						<input type="search" name="query" x-model="query" placeholder="Search entries..." required />
-						<button type="submit" x-bind:aria-busy="loading['entries.search'] === true">Search</button>
+						<input type="search" name="query" x-model="query" placeholder="Оруулга хайх..." required />
+						<button type="submit" x-bind:aria-busy="loading['entries.search'] === true">Хайх</button>
 					</fieldset>
 				</form>
 			</nav>

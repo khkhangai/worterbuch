@@ -4,8 +4,8 @@ use sqlx::{sqlite::SqlitePool, Row};
 
 use crate::{
     models::{
-        q, Comment, Dicts, Entry, GlossaryWord, LangMap, Relation, RelationsQuery, SearchQuery,
-        Stats, Suggestion, STATUS_ENABLED,
+        q, AdminHeadword, AdminTranslationRow, Comment, Dicts, Entry, GlossaryWord, LangMap,
+        Relation, RelationsQuery, SearchQuery, Stats, Suggestion, STATUS_ENABLED,
     },
     tokenizer::{Tokenizer, TokenizerError, Tokenizers},
 };
@@ -612,6 +612,29 @@ impl Manager {
             .await?;
         let stats: Stats = serde_json::from_str(&row.0).unwrap_or_default();
         Ok(stats)
+    }
+
+    /// All dictionary headwords (entries with outgoing relations), optional lang filter.
+    pub async fn list_admin_headwords(&self, lang: &str) -> Result<Vec<AdminHeadword>, Error> {
+        let rows: Vec<AdminHeadword> = sqlx::query_as(&q.list_admin_headwords.query)
+            .bind(lang)
+            .fetch_all(&self.db)
+            .await?;
+        Ok(rows)
+    }
+
+    /// Headwords with one row per linked definition (translation).
+    pub async fn list_admin_with_translations(
+        &self,
+        head_lang: &str,
+        def_lang: &str,
+    ) -> Result<Vec<AdminTranslationRow>, Error> {
+        let rows: Vec<AdminTranslationRow> = sqlx::query_as(&q.list_admin_with_translations.query)
+            .bind(head_lang)
+            .bind(def_lang)
+            .fetch_all(&self.db)
+            .await?;
+        Ok(rows)
     }
 
     /// Get all normalized words for a given language (for building autocomplete trie).

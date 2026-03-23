@@ -58,8 +58,14 @@ pub fn init_handlers(ctx: Arc<Ctx>) -> Router {
         .route("/admin", get(admin::render_index_page))
         .route("/admin/search", get(admin::render_search_page))
         .route("/admin/pending", get(admin::render_pending_page))
+        .route("/admin/wordlist", get(admin::render_wordlist_page))
         // Admin API.
         .route("/api/stats", get(admin::get_stats))
+        .route("/api/entries/heads", get(admin::list_headwords))
+        .route(
+            "/api/entries/with-translations",
+            get(admin::list_with_translations),
+        )
         .route(
             "/api/entries/{fromLang}/{toLang}/{q}",
             get(search::search_admin),

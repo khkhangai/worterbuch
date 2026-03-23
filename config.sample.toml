@@ -127,13 +127,3 @@ tokenizer = "default:simple"
 
 [lang.mongolian.types]
 noun = "Nomen"
-
-[lang.english]
-name = "Englisch"
-tokenizer = "default:english"
-
-[lang.english.types]
-noun = "Substantiv"
-verb = "Verb"
-adj = "Adjektiv"
-adv = "Adverb"

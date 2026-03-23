@@ -110,13 +110,43 @@ function globalComponent() {
     }
 }
 
+function wordlistComponent() {
+    return {
+        rows: [],
+        headLang: '',
+        defLang: '',
+
+        onLoad() {
+            this.refresh();
+        },
+
+        refresh() {
+            const q = new URLSearchParams();
+            if (this.headLang) {
+                q.set('head_lang', this.headLang);
+            }
+            if (this.defLang) {
+                q.set('def_lang', this.defLang);
+            }
+            const suffix = q.toString() ? `?${q.toString()}` : '';
+            this.api('entries.translations', `/entries/with-translations${suffix}`).then((data) => {
+                this.rows = data || [];
+            });
+        }
+    };
+}
+
 function homeComponent() {
     return {
         stats: null,
+        headwords: [],
 
         onLoad() {
             this.api('stats', '/stats').then((data) => {
                 this.stats = data;
+            });
+            this.api('entries.heads', '/entries/heads').then((data) => {
+                this.headwords = data || [];
             });
         }
     }
@@ -268,7 +298,7 @@ function searchResultsComponent(typ) {
         },
 
         onDetatchRelation(entryID, relID) {
-            if (!confirm("Detatch this definition from the above entry? It will not be deleted from the database and may still be attached to other entries.")) {
+            if (!confirm("Энэ тодорхойлолтыг дээрх оруулгаас тусгаарлах уу? Өгөгдлийн санд устгагдахгүй, бусад оруулгад холбогдож байж болно.")) {
                 return;
             }
 
@@ -296,7 +326,7 @@ function searchResultsComponent(typ) {
         },
 
         onDeleteEntry(id) {
-            if (!confirm("Delete this entry? The definitions are not deleted and may be attached to other entries.")) {
+            if (!confirm("Энэ оруулгыг устгах уу? Тодорхойлолтууд устгагдахгүй, бусад оруулгад холбогдож байж болно.")) {
                 return;
             }
             this.api('entries.delete', `/entries/${id}`, 'DELETE').then(() => {
@@ -326,7 +356,7 @@ function searchResultsComponent(typ) {
         },
 
         onClearPending() {
-            if (!confirm("Delete all pending entries and comments?")) {
+            if (!confirm("Хүлээгдэж буй бүх оруулга болон сэтгэгдлийг устгах уу?")) {
                 return false;
             }
             this.api('entries.delete', `/entries/pending`, 'DELETE').then(() => this.refresh());
@@ -392,7 +422,7 @@ function entryComponent() {
 
         onSave() {
             if (this.parentEntries.length > 1) {
-                if (!confirm(`Update this definition across ${this.parentEntries.length} parent entries?`)) {
+                if (!confirm(`Энэ тодорхойлолтыг ${this.parentEntries.length} эх оруулгад шинэчлэх үү?`)) {
                     return;
                 }
             }
@@ -400,7 +430,7 @@ function entryComponent() {
             try {
                 this.entry.meta = JSON.parse(this.entry.meta_str);
             } catch (e) {
-                alert(`Error in meta JSON: ${e.toString()}`);
+                alert(`Мета JSON алдаа: ${e.toString()}`);
                 return;
             }
 
@@ -430,7 +460,7 @@ function entryComponent() {
         },
 
         onDeleteEntry() {
-            const msg = `Delete this definition from ${this.parentEntries.length} parent entries?`;
+            const msg = `Энэ тодорхойлолтыг ${this.parentEntries.length} эх оруулгаас устгах уу?`;
             if (!confirm(msg)) {
                 return;
             }

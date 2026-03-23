@@ -1,13 +1,13 @@
 use std::{collections::HashMap, sync::Arc};
 
 use axum::{
-    extract::State,
+    extract::{Query, State},
     http::StatusCode,
     response::{Html, IntoResponse},
 };
 
 use super::{json, ApiResp, Ctx, Result};
-use crate::models::Stats;
+use crate::models::{AdminHeadword, AdminTranslationRow, Stats};
 
 #[derive(serde::Serialize)]
 pub struct ConfigResp {
@@ -27,6 +27,44 @@ pub struct LangResp {
 pub async fn get_stats(State(ctx): State<Arc<Ctx>>) -> Result<ApiResp<Stats>> {
     let stats = ctx.mgr.get_stats().await?;
     Ok(json(stats))
+}
+
+#[derive(serde::Deserialize, Default)]
+pub struct HeadsQuery {
+    /// Language id (e.g. `german`); omit or empty for all headwords.
+    #[serde(default)]
+    pub lang: String,
+}
+
+/// List dictionary headwords for the admin dashboard.
+pub async fn list_headwords(
+    State(ctx): State<Arc<Ctx>>,
+    Query(q): Query<HeadsQuery>,
+) -> Result<ApiResp<Vec<AdminHeadword>>> {
+    let rows = ctx.mgr.list_admin_headwords(&q.lang).await?;
+    Ok(json(rows))
+}
+
+#[derive(serde::Deserialize, Default)]
+pub struct TranslationsQuery {
+    /// Filter by head (source) language id; empty = all.
+    #[serde(default)]
+    pub head_lang: String,
+    /// Filter by definition (target) language id; empty = all.
+    #[serde(default)]
+    pub def_lang: String,
+}
+
+/// Headwords with linked translation rows for admin word list.
+pub async fn list_with_translations(
+    State(ctx): State<Arc<Ctx>>,
+    Query(q): Query<TranslationsQuery>,
+) -> Result<ApiResp<Vec<AdminTranslationRow>>> {
+    let rows = ctx
+        .mgr
+        .list_admin_with_translations(&q.head_lang, &q.def_lang)
+        .await?;
+    Ok(json(rows))
 }
 
 /// Get public config.
@@ -64,12 +102,17 @@ pub async fn render_index_page(State(ctx): State<Arc<Ctx>>) -> impl IntoResponse
 
 /// Admin search page.
 pub async fn render_search_page(State(ctx): State<Arc<Ctx>>) -> impl IntoResponse {
-    render_admin(&ctx, "admin/search.html", "Search")
+    render_admin(&ctx, "admin/search.html", "Хайлт")
 }
 
 /// Admin pending page.
 pub async fn render_pending_page(State(ctx): State<Arc<Ctx>>) -> impl IntoResponse {
-    render_admin(&ctx, "admin/pending.html", "Pending")
+    render_admin(&ctx, "admin/pending.html", "Хүлээгдэж буй")
+}
+
+/// Admin list: all entries with translations.
+pub async fn render_wordlist_page(State(ctx): State<Arc<Ctx>>) -> impl IntoResponse {
+    render_admin(&ctx, "admin/wordlist.html", "Орчуулгын жагсаалт")
 }
 
 /// Render admin page with Tera (using embedded admin templates).

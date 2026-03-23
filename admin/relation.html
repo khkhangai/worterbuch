@@ -5,7 +5,7 @@
     <template x-if="isVisible">
         <aside class="side-panel">
             <header>
-                <h3>Edit relation</h3>
+                <h3>Холбоо засах</h3>
                 <button class="outline secondary" @click.prevent="onClose">&times;</button>
             </header>
 
@@ -19,7 +19,7 @@
                 <template x-if="Object.keys(config.languages[entry.lang].types).length > 0">
                     <div>
                         <label data-field>
-                            Relation type
+                            Холбооны төрөл
                             <select x-model="entry.relation.types" multiple>
                                 <template x-for="[id, typ] in Object.entries(config.languages[entry.lang].types)" :key="id">
                                     <option :value="id" x-text="typ" x-bind:selected="entry.relation.types.indexOf(id) > -1"></option>
@@ -28,30 +28,30 @@
                         </label>
 
                         <label data-field>
-                            Tags
-                            <textarea x-model="entry.relation.tags" rows="2" placeholder="One per line"></textarea>
+                            Шошго
+                            <textarea x-model="entry.relation.tags" rows="2" placeholder="Мөр бүрт нэг"></textarea>
                         </label>
                     </div>
                 </template>
 
                 <label data-field>
-                    Notes
+                    Тэмдэглэл
                     <textarea x-model="entry.relation.notes" rows="2"></textarea>
                 </label>
 
                 <br />
                 <div hstack>
-                    <button type="submit">Save</button>
-                    <button type="button" class="secondary" @click.prevent="onClose">Cancel</button>
+                    <button type="submit">Хадгалах</button>
+                    <button type="button" class="secondary" @click.prevent="onClose">Болих</button>
                 </div>
             </form>
 
             <footer>
                 <ul class="unstyled">
-                    <li><strong>Relation ID:</strong> <code x-text="entry.relation.id"></code></li>
-                    <li><strong>Parent ID:</strong> <code x-text="entry.parent.id"></code></li>
-                    <li><strong>Definition ID:</strong> <code x-text="entry.id"></code></li>
-                    <li><strong>Created:</strong> <span x-text="entry.relation.created_at.slice(0, 16).replace('T', ' ')"></span></li>
+                    <li><strong>Холбооны ID:</strong> <code x-text="entry.relation.id"></code></li>
+                    <li><strong>Эх ID:</strong> <code x-text="entry.parent.id"></code></li>
+                    <li><strong>Тодорхойлолтын ID:</strong> <code x-text="entry.id"></code></li>
+                    <li><strong>Үүсгэсэн:</strong> <span x-text="entry.relation.created_at.slice(0, 16).replace('T', ' ')"></span></li>
                 </ul>
             </footer>
         </aside>

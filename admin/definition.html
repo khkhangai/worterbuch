@@ -5,7 +5,7 @@
     <template x-if="isVisible">
         <aside class="side-panel">
             <header>
-                <h3>Add definition</h3>
+                <h3>Тодорхойлолт нэмэх</h3>
                 <button class="outline secondary" @click.prevent="onClose">&times;</button>
             </header>
 
@@ -18,7 +18,7 @@
                 </figure>
 
                 <label>
-                    Definition
+                    Тодорхойлолт
                     <template x-for="(item, idx) in def.content" :key="idx">
                         <fieldset class="group content-input">
                             <textarea x-model="def.content[idx]" required :autofocus="idx === 0" rows="2"></textarea>
@@ -26,13 +26,13 @@
                         </fieldset>
                     </template>
                 </label>
-                <p><a href="#" @click.prevent="onAddDefContentItem">+ Add variant</a></p>
+                <p><a href="#" @click.prevent="onAddDefContentItem">+ Хувилбар нэмэх</a></p>
 
                 <template x-if="Object.keys(config.languages[parent.lang].types).length > 0">
                     <div>
                         <div class="row">
                             <label class="col col-6">
-                                Language
+                                Хэл
                                 <select x-model="def.lang">
                                     <template x-for="[id, l] in Object.entries(config.languages)" :key="id">
                                         <option :value="id" x-text="l.name"></option>
@@ -40,7 +40,7 @@
                                 </select>
                             </label>
                             <label class="col col-6">
-                                Relation type
+                                Холбооны төрөл
                                 <select x-model="def.types" multiple required>
                                     <template x-for="[id, typ] in Object.entries(config.languages[def.lang].types)" :key="id">
                                         <option :value="id" x-text="typ"></option>
@@ -50,20 +50,20 @@
                         </div>
 
                         <label>
-                            Tags
-                            <textarea x-model="def.tags" rows="2" placeholder="One per line"></textarea>
+                            Шошго
+                            <textarea x-model="def.tags" rows="2" placeholder="Мөр бүрт нэг"></textarea>
                         </label>
                     </div>
                 </template>
 
                 <label>
-                    Notes
+                    Тэмдэглэл
                     <textarea x-model="def.notes" rows="2"></textarea>
                 </label>
 
                 <fieldset class="group">
-                    <button type="submit">Save</button>
-                    <button type="button" class="secondary" @click.prevent="onClose">Cancel</button>
+                    <button type="submit">Хадгалах</button>
+                    <button type="button" class="secondary" @click.prevent="onClose">Болих</button>
                 </fieldset>
             </form>
         </aside>

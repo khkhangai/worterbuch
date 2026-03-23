@@ -5,13 +5,13 @@
     <template x-if="isVisible">
         <aside class="side-panel">
             <header>
-                <h3 x-text="isNew ? 'New entry' : 'Edit entry'"></h3>
+                <h3 x-text="isNew ? 'Шинэ оруулга' : 'Оруулга засах'"></h3>
                 <button class="outline secondary" @click.prevent="onClose">&times;</button>
             </header>
 
             <form @submit.prevent="onSave">
                 <label data-field>
-                    Content
+                    Агуулга
                     <template x-for="(item, idx) in entry.content" :key="idx">
                         <fieldset class="group content-input">
                             <textarea x-model="entry.content[idx]" required :autofocus="idx === 0" rows="2" autofocus></textarea>
@@ -19,11 +19,11 @@
                         </fieldset>
                     </template>
                 </label>
-                <p><a href="#" @click.prevent="onAddContentItem">+ Add variant</a></p>
+                <p><a href="#" @click.prevent="onAddContentItem">+ Хувилбар нэмэх</a></p>
 
                 <div class="row">
                     <label class="col col-6">
-                        Language
+                        Хэл
                         <select x-model="entry.lang" required>
                             <template x-for="[id, l] in Object.entries(config.languages)" :key="id">
                                 <option :value="id" x-text="l.name" x-bind:selected="id === entry.lang"></option>
@@ -31,62 +31,62 @@
                         </select>
                     </label>
                     <label class="col col-6" data-field>
-                        Initial
+                        Эхний үсэг
                         <input type="text" x-model="entry.initial" @focus="onFocusInitial" required aria-describedby="initial-hint" />
-                        <small data-hint id="initial-hint">Initial alphabet/character of the word for the A-Z glossary.</small>
+                        <small data-hint id="initial-hint">A–Z тольд зориулсан үгийн эхний үсэг эсвэл тэмдэгт.</small>
                     </label>
                 </div>
 
                 <details>
                     <summary>
                         <span class="icon-link">
-                            <img class="icon" src="/admin/static/settings.svg?v={{ asset_ver }}" alt="" /> Advanced options
+                            <img class="icon" src="/admin/static/settings.svg?v={{ asset_ver }}" alt="" /> Нэмэлт тохиргоо
                         </span>
                     </summary>
                     <div class="row">
                         <label class="col col-6" data-field>
-                            Status
+                            Төлөв
                             <select x-model="entry.status" required aria-describedby="status-hint">
-                                <option value="enabled">Enabled</option>
-                                <option value="disabled">Disabled</option>
+                                <option value="enabled">Идэвхтэй</option>
+                                <option value="disabled">Идэвхгүй</option>
                             </select>
-                            <small data-hint id="status-hint">Disabled entries are hidden from public</small>
+                            <small data-hint id="status-hint">Идэвхгүй оруулга олон нийтэд харагдахгүй</small>
                         </label>
                         <label class="col col-6" data-field>
-                            Weight
-                            <input type="number" step="0.01" x-model="entry.weight" placeholder="0 = auto" aria-describedby="weight-hint" />
-                            <small data-hint id="weight-hint">(Optional). Only set if this word has to be specifically boosted above other results. Smaller values rank higher</small>
+                            Жин
+                            <input type="number" step="0.01" x-model="entry.weight" placeholder="0 = автомат" aria-describedby="weight-hint" />
+                            <small data-hint id="weight-hint">(Сонголттой). Зөвхөн энэ үгийг бусад үр дүнгээс дээгүүр эрэмбэлэх шаардлагатай бол тохируулна. Бага утга дээгүүр байрлана</small>
                         </label>
                     </div>
 
                     <label data-field>
-                        Phonetic notations
-                        <textarea x-model="entry.phones" rows="2" placeholder="One per line" aria-describedby="phones-hint"></textarea>
-                        <small data-hint id="phones-hint">Pronunciation, IPA etc.</small>
+                        Дуудлага, IPA
+                        <textarea x-model="entry.phones" rows="2" placeholder="Мөр бүрт нэг" aria-describedby="phones-hint"></textarea>
+                        <small data-hint id="phones-hint">Дуудлага, IPA гэх мэт</small>
                     </label>
 
                     <label data-field>
-                        Tags
-                        <textarea x-model="entry.tags" rows="2" placeholder="One per line" aria-describedby="tags-hint"></textarea>
-                        <small data-hint id="tags-hint">One or more tags categorizing the entry. One per line.</small>
+                        Шошго
+                        <textarea x-model="entry.tags" rows="2" placeholder="Мөр бүрт нэг" aria-describedby="tags-hint"></textarea>
+                        <small data-hint id="tags-hint">Оруулгыг ангилах нэг буюу олон шошго. Мөр бүрт нэг.</small>
                     </label>
 
                     <label data-field>
-                        Search tokens
-                        <textarea x-model="entry.tokens" rows="2" placeholder="One per line (blank = auto)" aria-describedby="tokens-hint"></textarea>
-                        <small data-hint id="tokens-hint">Fulltext / stemmed tokens for fulltext search. One per line.</small>
+                        Хайлтын токен
+                        <textarea x-model="entry.tokens" rows="2" placeholder="Мөр бүрт нэг (хоосон = автомат)" aria-describedby="tokens-hint"></textarea>
+                        <small data-hint id="tokens-hint">Бүтэн текстийн хайлтын токен. Мөр бүрт нэг.</small>
                     </label>
 
                     <label data-field>
-                        Notes
+                        Тэмдэглэл
                         <textarea x-model="entry.notes" rows="2" aria-describedby="notes-hint"></textarea>
-                        <small data-hint id="notes-hint">Optional description</small>
+                        <small data-hint id="notes-hint">Сонголттой тайлбар</small>
                     </label>
 
                     <label data-field>
-                        Meta (JSON)
+                        Мета (JSON)
                         <textarea x-model="entry.meta_str" rows="2" aria-describedby="meta-hint"></textarea>
-                        <small data-hint id="meta-hint">Optional JSON attributes that can be used in templates</small>
+                        <small data-hint id="meta-hint">Загваруудад ашиглах боломжтой JSON атрибут (сонголттой)</small>
                     </label>
                 </details>
 
@@ -94,12 +94,12 @@
                 <div class="row">
                     <div class="col-4">
                         <div class="hstack">
-                            <button type="submit" x-bind:aria-busy="loading['entries.update'] === true || loading['entries.create'] === true">Save</button>
-                            <button type="button" class="secondary" @click.prevent="onClose">Cancel</button>
+                            <button type="submit" x-bind:aria-busy="loading['entries.update'] === true || loading['entries.create'] === true">Хадгалах</button>
+                            <button type="button" class="secondary" @click.prevent="onClose">Болих</button>
                         </div>
                     </div>
                     <div class="col-8 col-end">
-                        <button x-if="!isNew" @click.prevent="onDeleteEntry" class="danger">Delete entry</button>
+                        <button x-if="!isNew" @click.prevent="onDeleteEntry" class="danger">Оруулга устгах</button>
                     </div>
                 </div>
                 <br />
@@ -108,7 +108,7 @@
             <footer x-show="!isNew">
                 <template x-if="parentEntries.length > 0">
                     <article class="card mt-6">
-                        <h3>Parent entries (<span x-text="parentEntries.length"></span>)</h3>
+                        <h3>Эх оруулга (<span x-text="parentEntries.length"></span>)</h3>
                         <ul class="unstyled meta">
                             <template x-for="r in parentEntries" :key="r.id">
                                 <li>
@@ -127,8 +127,8 @@
                     <ul class="unstyled meta">
                         <li><label>ID</label> <code x-text="entry.id"></code></li>
                         <li><label>GUID</label> <code x-text="entry.guid"></code><br></li>
-                        <li><label>Created</label> <span x-text="entry.created_at?.slice(0, 16).replace('T', ' ')"></span></li>
-                        <li><label>Updated</label> <span x-text="entry.updated_at?.slice(0, 16).replace('T', ' ')"></span></li>
+                        <li><label>Үүсгэсэн</label> <span x-text="entry.created_at?.slice(0, 16).replace('T', ' ')"></span></li>
+                        <li><label>Шинэчилсэн</label> <span x-text="entry.updated_at?.slice(0, 16).replace('T', ' ')"></span></li>
                     </ul>
                 </article>
             </footer>

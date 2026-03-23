@@ -4,7 +4,7 @@
 <section x-data="searchResultsComponent('search')" x-init="onLoad" @search.window="onSearch" class="entries">
     <template x-if="!id && loading['entries.search'] !== true">
         <hgroup>
-            <h2><span x-text="total"></span> results for "<span x-text="query"></span>"</h2><br />
+            <h2>«<span x-text="query"></span>» хайлтаар <span x-text="total"></span> илэрц</h2><br />
         </hgroup>
     </template>
     <template x-if="loading['entries.search'] === true">
@@ -28,8 +28,8 @@
                     <span x-text="config.languages[e.lang].name" class="badge secondary"></span>
                 </hgroup>
                 <nav class="hstack">
-                    <a href="#" @click.prevent="onEditEntry(e)" class="icon-link"><img class="icon icon-primary" src="/admin/static/edit.svg?v={{ asset_ver }}" alt="" /> Edit</a>  
-                    <a href="#" @click.prevent="onDeleteEntry(e.id)" class="icon-link"><img class="icon icon-primary" src="/admin/static/delete.svg?v={{ asset_ver }}" alt="" /> Delete</a>
+                    <a href="#" @click.prevent="onEditEntry(e)" class="icon-link"><img class="icon icon-primary" src="/admin/static/edit.svg?v={{ asset_ver }}" alt="" /> Засах</a>  
+                    <a href="#" @click.prevent="onDeleteEntry(e.id)" class="icon-link"><img class="icon icon-primary" src="/admin/static/delete.svg?v={{ asset_ver }}" alt="" /> Устгах</a>
                 </nav>
             </header>
 
@@ -49,10 +49,10 @@
                             </p>
                         </div>
                         <nav class="def-actions">
-                            <a href="#" @click.prevent="onEditEntry(r, e)" class="icon-link"><img class="icon icon-primary" src="/admin/static/edit.svg?v={{ asset_ver }}" alt="" /> Edit definition</a>
-                            <a href="#" @click.prevent="onEditRelation(r, e)" class="icon-link"><img class="icon icon-primary" src="/admin/static/edit.svg?v={{ asset_ver }}" alt="" /> Edit relation</a>
-                            <a href="#" @click.prevent="onDetatchRelation(e.id, r.relation.id)" class="icon-link"><img class="icon icon-primary" src="/admin/static/link.svg?v={{ asset_ver }}" alt="" /> Detach relation</a>
-                            <a href="#" @click.prevent="onDeleteRelationEntry(r.id)" class="icon-link"><img class="icon icon-primary" src="/admin/static/delete.svg?v={{ asset_ver }}" alt="" /> Delete</a>
+                            <a href="#" @click.prevent="onEditEntry(r, e)" class="icon-link"><img class="icon icon-primary" src="/admin/static/edit.svg?v={{ asset_ver }}" alt="" /> Тодорхойлолт засах</a>
+                            <a href="#" @click.prevent="onEditRelation(r, e)" class="icon-link"><img class="icon icon-primary" src="/admin/static/edit.svg?v={{ asset_ver }}" alt="" /> Холбоо засах</a>
+                            <a href="#" @click.prevent="onDetatchRelation(e.id, r.relation.id)" class="icon-link"><img class="icon icon-primary" src="/admin/static/link.svg?v={{ asset_ver }}" alt="" /> Холбоог тусгаарлах</a>
+                            <a href="#" @click.prevent="onDeleteRelationEntry(r.id)" class="icon-link"><img class="icon icon-primary" src="/admin/static/delete.svg?v={{ asset_ver }}" alt="" /> Устгах</a>
                             <menu class="buttons">
                                 <button class="outline secondary" @click.prevent="onReorderRelation(e, r, n, -1)">&uarr;</button>
                                 <button class="outline secondary" @click.prevent="onReorderRelation(e, r, n, 1)">&darr;</button>
@@ -63,11 +63,11 @@
             </ol>
 
             <footer>
-                <a href="#" class="button outline" @click.prevent="onAddDefinition(e)">+ Add definition</a>
+                <a href="#" class="button outline" @click.prevent="onAddDefinition(e)">+ Тодорхойлолт нэмэх</a>
                 <template x-if="order[e.id]">
                     <div class="group">
-                        <button class="secondary" @click.prevent="onResetRelationOrder(e)">Reset</button>
-                        <button @click.prevent="onSaveRelationOrder(e)">Save order</button>
+                        <button class="secondary" @click.prevent="onResetRelationOrder(e)">Буцаах</button>
+                        <button @click.prevent="onSaveRelationOrder(e)">Дараалал хадгалах</button>
                     </div>
                 </template>
             </footer>

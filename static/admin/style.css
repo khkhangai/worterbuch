@@ -52,6 +52,48 @@ button[aria-busy="true"]::after {
 }
 
 
+/* dashboard word list */
+.admin-headwords header h3 {
+    margin-bottom: var(--space-2);
+}
+.admin-headwords-scroll {
+    max-height: min(70vh, 36rem);
+    overflow: auto;
+    margin-top: var(--space-4);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.admin-headwords-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+.admin-headwords-table th,
+.admin-headwords-table td {
+    padding: var(--space-2) var(--space-3);
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+}
+.admin-headwords-table thead th {
+    position: sticky;
+    top: 0;
+    background: var(--card);
+    z-index: 1;
+    font-weight: 600;
+}
+.admin-headwords-table tbody tr:hover {
+    background: var(--muted);
+}
+
+.wordlist-actions {
+    white-space: nowrap;
+}
+.wordlist-actions .button {
+    margin-right: var(--space-2);
+    margin-bottom: var(--space-1);
+}
+
 /* dashboard */
 .stat-card {
     text-align: center;

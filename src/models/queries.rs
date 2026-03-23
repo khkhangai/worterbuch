@@ -45,6 +45,10 @@ pub struct Queries {
     pub get_all_words: yesqlr::Query,
     #[name = "get-stats"]
     pub get_stats: yesqlr::Query,
+    #[name = "list-admin-headwords"]
+    pub list_admin_headwords: yesqlr::Query,
+    #[name = "list-admin-with-translations"]
+    pub list_admin_with_translations: yesqlr::Query,
     #[name = "get-pending-entries"]
     pub get_pending_entries: yesqlr::Query,
     #[name = "insert-submission-entry"]
