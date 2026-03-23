@@ -1,3 +1,9 @@
 vendor/
 target/
 .zig-cache/
+
+# Local secrets and database (copy config.sample.toml → config.toml)
+config.toml
+data.db
+data.db-shm
+data.db-wal

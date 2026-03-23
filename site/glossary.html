@@ -3,7 +3,7 @@
 {% block content %}
 <section class="content glossary">
     {% if not initials or initials | length == 0 %}
-        <h2>{{ t(key="public.glossaryTitle") }}</h2>
+        <h2>{{ ts(key="public.glossaryTitle", lang=from_lang_name) }}</h2>
         <p>{{ t(key="public.noResults") }}</p>
     {% else %}
         <nav class="index">

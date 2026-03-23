@@ -188,13 +188,22 @@ button:hover,
   display: inline-block;
 }
 
-.logo img {
-  height: auto;
-  max-height: 42px;
+.logo-link {
+  text-decoration: none;
+  color: inherit;
 }
 
-.home .logo img {
-  max-width: 250px;
+.logo-text {
+  display: inline-block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--primary);
+}
+
+.home .logo-text {
+  font-size: clamp(2rem, 6vw, 2.75rem);
 }
 
 .intro {

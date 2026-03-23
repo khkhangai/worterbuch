@@ -1,0 +1,1502 @@
+-,,abgeschlossenes Intervall-n.,german,,default:german,,,,,{}
+^,,хэрчим,mongolian,,default:simple,,,,noun,{}
+-,,abhängige Variable-f.,german,,default:german,,,,,{}
+^,,хувьсах хэмжигдэхүүн,mongolian,,default:simple,,,,noun,{}
+-,,abhängiges Differential-n.,german,,default:german,,,,,{}
+^,,хамааралтай дифференциал,mongolian,,default:simple,,,,noun,{}
+-,,Abklingfunktion-f.,german,,default:german,,,,,{}
+^,,буурах фунц,mongolian,,default:simple,,,,noun,{}
+-,,Abkühlungsgesetz nach Newton,german,,default:german,,,,,{}
+^,,Ньютоны хөрөлтийн хууль,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung der elementaren Funktionen,german,,default:german,,,,,{}
+^,,элементар функцүүдийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung der Umkehrfunktion-f.,german,,default:german,,,,,{}
+^,,урвуу функцийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung einer impliziten Funktion-f.,german,,default:german,,,,,{}
+^,,далд функцийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung einer in der Parametrform dargestellten Funktion-f.,german,,default:german,,,,,{}
+^,,параметр хэлбэрт өгөгдсөн функцийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung einer zusammengesetzten Funktion-f.,german,,default:german,,,,,{}
+^,,давхар функцийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung n-ter Ordnung-f.,german,,default:german,,,,,{}
+^,,n-р эрэмбийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,äußere Ableitung,german,,default:german,,,,,{}
+^,,гадаад удамжлал,mongolian,,default:simple,,,,noun,{}
+-,,еrste Ableitung,german,,default:german,,,,,{}
+^,,1 дүгээр уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitung der höheren Ordnung-f.,german,,default:german,,,,,{}
+^,,дээд эрэмбийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,implizite Ableitung,german,,default:german,,,,,{}
+^,,далд уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,innere Ableitung,german,,default:german,,,,,{}
+^,,дотоод уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,linksseitige Ableitung,german,,default:german,,,,,{}
+^,,зүүн өрөөсгөл уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,logarithmische Ableitung,german,,default:german,,,,,{}
+^,,логарифан уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,rechtsseitige Ableitung,german,,default:german,,,,,{}
+^,,баруун өрөөсгөл уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitungsfunktion-f.,german,,default:german,,,,,{}
+^,,функцийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Ableitungsregeln-Pl.,german,,default:german,,,,,{}
+^,,дифференциалчлах дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,absolut konvergente Reihe-f.,german,,default:german,,,,,{}
+^,,абсолют нийлдэг цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Abspaltung eines Linearfaktors,german,,default:german,,,,,{}
+^,,шугаман үржигдэхүүнээр задлах,mongolian,,default:simple,,,,noun,{}
+-,,Abstand einer Geraden von einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгай шулууны хоорондох зай,mongolian,,default:simple,,,,noun,{}
+-,,Abstand eines Punktes von einer Ebene-f.,german,,default:german,,,,,{}
+^,,цэгээс хавтгай хүртэлх зай,mongolian,,default:simple,,,,noun,{}
+-,,Abstand eines Punktes von einer Geraden-f.,german,,default:german,,,,,{}
+^,,цэгээс шулуун хүртэлх зай,mongolian,,default:simple,,,,noun,{}
+-,,Abstand zweier paralleler Ebenen-Pl.,german,,default:german,,,,,{}
+^,,хоёр параллель хавтгайн зай,mongolian,,default:simple,,,,noun,{}
+-,,Abstand zweier paralleler Geraden-Pl.,german,,default:german,,,,,{}
+^,,параллель хоёр шулууны зай,mongolian,,default:simple,,,,noun,{}
+-,,Abstand zweier windschiefer Geraden-Pl.,german,,default:german,,,,,{}
+^,,солбисон хоёр шулууны зай,mongolian,,default:simple,,,,noun,{}
+-,,Abstandskoordinate-Pl.,german,,default:german,,,,,{}
+^,,зайн координатууд,mongolian,,default:simple,,,,noun,{}
+-,,Abszisse eines Punktes-m.,german,,default:german,,,,,{}
+^,,цэгийн абсцисс координат,mongolian,,default:simple,,,,noun,{}
+-,,Achsenabschnitt-m.,german,,default:german,,,,,{}
+^,,координатын тэнхлэгийн хэрчим,mongolian,,default:simple,,,,noun,{}
+-,,Achsenabschittsform einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулууны хялбар тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme-Pl.,german,,default:german,,,,,{}
+^,,нэмэх теоромууд,mongolian,,default:simple,,,,noun,{}
+-,,Addition von Vektoren-Pl.,german,,default:german,,,,,{}
+^,,векторуудыг нэмэх,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme der Hyperbelfunktion-Pl.,german,,default:german,,,,,{}
+^,,гиперболлог функцийн нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme der trigonometrischen Funktionen-Pl.,german,,default:german,,,,,{}
+^,,тригонометр функцүүдийн нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme der algebrischen Funktionen-Pl.,german,,default:german,,,,,{}
+^,,алгебр функцүүдийн нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme  der Gleichung-f.,german,,default:german,,,,,{}
+^,,тэгшитгэлийн нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,allgemeine binomische Reihe-f.,german,,default:german,,,,,{}
+^,,биномын ерөнхий цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme der Kosinusfunktion-f.,german,,default:german,,,,,{}
+^,,косинус функцийн нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Additionstheoreme  der Sinusfunktion-f.,german,,default:german,,,,,{}
+^,,синус функцийн нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,allgemeines Kriterium für einen relativen Extremwert-m.,german,,default:german,,,,,{}
+^,,экстремумтай байх ерөнхий шинжүүр,mongolian,,default:simple,,,,noun,{}
+-,,alternierende geometrische Reihe-f.,german,,default:german,,,,,{}
+^,,тэмдэг сөөжилсөн цуваа,mongolian,,default:simple,,,,noun,{}
+-,,harmonische Reihe-f.,german,,default:german,,,,,{}
+^,,гармоник цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Altgrad-m.,german,,default:german,,,,,{}
+^,,"градус, хэм",mongolian,,default:simple,,,,noun,{}
+-,,Amplitude-f.,german,,default:german,,,,,{}
+^,,давтамж,mongolian,,default:simple,,,,noun,{}
+-,,analytische Darstellung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн аналитик дүрслэл,mongolian,,default:simple,,,,noun,{}
+-,,Anfangswert-m.,german,,default:german,,,,,{}
+^,,анхны утга,mongolian,,default:simple,,,,noun,{}
+-,,Ankathete-f.,german,,default:german,,,,,{}
+^,,налсан катет,mongolian,,default:simple,,,,noun,{}
+-,,Anordnungsaxion für reelle Zahlen-Pl.,german,,default:german,,,,,{}
+^,,бодит тоон эрэмбэ,mongolian,,default:simple,,,,noun,{}
+-,,Anstieg einer in  Polarkoordinaten dargestellten Kurve-f.,german,,default:german,,,,,{}
+^,,Туйлын координатаар илэрхийлэгдсэн муруйн өсөлт,mongolian,,default:simple,,,,noun,{}
+-,,anti-parallele Vektoren-Pl.,german,,default:german,,,,,{}
+^,,эсрэг чиглэлтэй векторууд,mongolian,,default:simple,,,,noun,{}
+-,,Anwendungen der Differentialrechnung-f.,german,,default:german,,,,,{}
+^,,дифференциал тооллын хэрэглээ,mongolian,,default:simple,,,,noun,{}
+-,,Anwendungen der Integralrechnung-f.,german,,default:german,,,,,{}
+^,,интеграл тооллын хэрэглээ,mongolian,,default:simple,,,,noun,{}
+-,,aperiodische Schwingung-f.,german,,default:german,,,,,{}
+^,,үегүй хэлбэлзэл,mongolian,,default:simple,,,,noun,{}
+-,,aperodische Grenzfall-m.,german,,default:german,,,,,{}
+^,,үет бус хязгаарын утга,mongolian,,default:simple,,,,noun,{}
+-,,äquivalente Umformungen einer Gleichungen-f.,german,,default:german,,,,,{}
+^,,тэнцэтгэлийн төсөөтэй хувиргалтууд,mongolian,,default:simple,,,,noun,{}
+-,,äquivalente Umformungen einer Ungleichung-f.,german,,default:german,,,,,{}
+^,,тэнцэтгэл бишийн төсөөтэй хувиргалтууд,mongolian,,default:simple,,,,noun,{}
+-,,äquivalente Umformungen eines linearen Gleichungssystems-m.,german,,default:german,,,,,{}
+^,,шугаман тэнцэтгэлийн төсөөтэй хувиргалтууд,mongolian,,default:simple,,,,noun,{}
+-,,Arbeit einer Kraft-f.,german,,default:german,,,,,{}
+^,,хүчний ажил,mongolian,,default:simple,,,,noun,{}
+-,,Arbeit eines Gases,german,,default:german,,,,,{}
+^,,хийн ажил,mongolian,,default:simple,,,,noun,{}
+-,,Arbeit im Gravitionsfeld-n.,german,,default:german,,,,,{}
+^,,таталцлын талбар дахь ажил,mongolian,,default:simple,,,,noun,{}
+-,,Arbeitsgrößen-Pl.,german,,default:german,,,,,{}
+^,,ажлын нэгж,mongolian,,default:simple,,,,noun,{}
+-,,Arbeitsintegral-n.,german,,default:german,,,,,{}
+^,,ажлын интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Arbeitspunkt-m.,german,,default:german,,,,,{}
+^,,ажлын цэг,mongolian,,default:simple,,,,noun,{}
+-,,Archihmedische Spirale-f.,german,,default:german,,,,,{}
+^,,архимедийн спираль,mongolian,,default:simple,,,,noun,{}
+-,,Areafunktionen-Pl.,german,,default:german,,,,,{}
+^,,гипеоболлог урвуу функцүүд,mongolian,,default:simple,,,,noun,{}
+-,,Areakosinus hyperbolicus,german,,default:german,,,,,{}
+^,,урвуу гипербол косинус,mongolian,,default:simple,,,,noun,{}
+-,,Areakotangens hyperbolicus,german,,default:german,,,,,{}
+^,,урвуу гипербол котангенс,mongolian,,default:simple,,,,noun,{}
+-,,Areasinus hyperbolicus,german,,default:german,,,,,{}
+^,,урвуу гипербол синус,mongolian,,default:simple,,,,noun,{}
+-,,Areatangens hyperbolicus,german,,default:german,,,,,{}
+^,,урвуу гипербол тангенс,mongolian,,default:simple,,,,noun,{}
+-,,Arkusfunktionen-Pl.,german,,default:german,,,,,{}
+^,,тригонометрийн урвуу функцүүд,mongolian,,default:simple,,,,noun,{}
+-,,Arkuskosinusfunktionen-Pl.,german,,default:german,,,,,{}
+^,,урвуу косинус функц,mongolian,,default:simple,,,,noun,{}
+-,,Arkuskotangensfunktion-f.,german,,default:german,,,,,{}
+^,,урвуу котангенс функц,mongolian,,default:simple,,,,noun,{}
+-,,Arkussinusfunktion-f.,german,,default:german,,,,,{}
+^,,урвуу синус функц,mongolian,,default:simple,,,,noun,{}
+-,,Asymptoten-Pl.,german,,default:german,,,,,{}
+^,,асимптотууд,mongolian,,default:simple,,,,noun,{}
+-,,Asymptome im Unendlichen,german,,default:german,,,,,{}
+^,,төгсгөлгүй дахь асимптот,mongolian,,default:simple,,,,noun,{}
+-,,Asymptome einer gebrochenrationalen Funktion-f.,german,,default:german,,,,,{}
+^,,рационал функцийн асимптот,mongolian,,default:simple,,,,noun,{}
+-,,Asymptome einer Hyperbel-f.,german,,default:german,,,,,{}
+^,,гиперболын асимптот,mongolian,,default:simple,,,,noun,{}
+-,,Aufladung eines Kondensators-m.,german,,default:german,,,,,{}
+^,,цахилгаан хураагуурын цэнэг,mongolian,,default:simple,,,,noun,{}
+-,,äußere Ableitung-f.,german,,default:german,,,,,{}
+^,,гадаад уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,äußere Funktion-f.,german,,default:german,,,,,{}
+^,,гадаад функц,mongolian,,default:simple,,,,noun,{}
+-,,Basisvektoren-Pl.,german,,default:german,,,,,{}
+^,,суурь векторууд,mongolian,,default:simple,,,,noun,{}
+-,,Berechnung-f.,german,,default:german,,,,,{}
+^,,бодолт,mongolian,,default:simple,,,,noun,{}
+-,,Berechnung eines bestimmten Integrals-n.,german,,default:german,,,,,{}
+^,,тодорхой интегралыг бодох,mongolian,,default:simple,,,,noun,{}
+-,,Berechnung eines Skalarproduktes-n.,german,,default:german,,,,,{}
+^,,скаляр үржвэрийг бодох,mongolian,,default:simple,,,,noun,{}
+-,,Berechnung eines uneigentlichen Integrals-n.,german,,default:german,,,,,{}
+^,,өргөтгөсөн үржвэрийг бодох,mongolian,,default:simple,,,,noun,{}
+-,,Berechnung eines Vektorproduktes-n.,german,,default:german,,,,,{}
+^,,вектор үржвэрийг бодох,mongolian,,default:simple,,,,noun,{}
+-,,Beschleunigung-f.,german,,default:german,,,,,{}
+^,,хурдатгал,mongolian,,default:simple,,,,noun,{}
+-,,Beschleunigung-Zeit-Funktion-f.,german,,default:german,,,,,{}
+^,,хурдатгал хугацаанаас хамаарсан функц,mongolian,,default:simple,,,,noun,{}
+-,,beständig konvergierende Potenzreihe-f.,german,,default:german,,,,,{}
+^,,тогтмол нийлдэг цуваа,mongolian,,default:simple,,,,noun,{}
+-,,bestimmtes Intagral-n.,german,,default:german,,,,,{}
+^,,тодорхой интеграл,mongolian,,default:simple,,,,noun,{}
+-,,bestimmtes Intagral Berechnung-f.,german,,default:german,,,,,{}
+^,,тодорхой интегралын бодолт,mongolian,,default:simple,,,,noun,{}
+-,,Betragsfunktion-f.,german,,default:german,,,,,{}
+^,,модулт функц,mongolian,,default:simple,,,,noun,{}
+-,,Betragsgleichung-f.,german,,default:german,,,,,{}
+^,,модульт тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Bewegung eines Massenpunktes-m.,german,,default:german,,,,,{}
+^,,цэгийн хөдөлгөөн,mongolian,,default:simple,,,,noun,{}
+-,,Bewegung mit konstanter Beschleunigung-f.,german,,default:german,,,,,{}
+^,,тогтмол хурдатгалтай хөдөлгөөн,mongolian,,default:simple,,,,noun,{}
+-,,"Bewegungsgleichung,",german,,default:german,,,,,{}
+^,,"хөдөлгөөний тэгшитгэл,",mongolian,,default:simple,,,,noun,{}
+-,,Integration-f.,german,,default:german,,,,,{}
+^,,интегралчлал,mongolian,,default:simple,,,,noun,{}
+-,,Beigegelichung-f.,german,,default:german,,,,,{}
+^,,статик хазаййлтын тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Biegelinie-f.,german,,default:german,,,,,{}
+^,,хазайлтын муруй,mongolian,,default:simple,,,,noun,{}
+-,,Biegesteifigkeit-f.,german,,default:german,,,,,{}
+^,,муруйлтын уян харимхайн чанар,mongolian,,default:simple,,,,noun,{}
+-,,Bildungsgesetz einer Folge-f.,german,,default:german,,,,,{}
+^,,цувааны ерөнхий гишүүний томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Biegemoment-n.,german,,default:german,,,,,{}
+^,,статик момент,mongolian,,default:simple,,,,noun,{}
+-,,Binärlogarithmus-m.,german,,default:german,,,,,{}
+^,,бинарлогарифм,mongolian,,default:simple,,,,noun,{}
+-,,Binom-n.,german,,default:german,,,,,{}
+^,,бином,mongolian,,default:simple,,,,noun,{}
+-,,Bogendifferential-n.,german,,default:german,,,,,{}
+^,,нумын дифференциал,mongolian,,default:simple,,,,noun,{}
+-,,Bogenelement-n.,german,,default:german,,,,,{}
+^,,нумын хэсэг элемент,mongolian,,default:simple,,,,noun,{}
+-,,Brennweite-f.,german,,default:german,,,,,{}
+^,,фокусуудын хоорондох зай,mongolian,,default:simple,,,,noun,{}
+-,,Brennpunkt einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын фокус,mongolian,,default:simple,,,,noun,{}
+-,,Brennpunkte einer Ellipse-f.,german,,default:german,,,,,{}
+^,,эллипсийн фокусууд,mongolian,,default:simple,,,,noun,{}
+-,,Brennpunkte einer Hyperbel-f.,german,,default:german,,,,,{}
+^,,гиперболын фокусууд,mongolian,,default:simple,,,,noun,{}
+-,,Darstellung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийг илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Darstellung einer Funktion durch eine Wertetabelle-f.,german,,default:german,,,,,{}
+^,,функцийг хүснэгтээр илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,"Darstellung einer Funktion, analytische",german,,default:german,,,,,{}
+^,,функцийн аналитик,mongolian,,default:simple,,,,noun,{}
+-,,"Darstellung einer Funktion, explizite",german,,default:german,,,,,{}
+^,,ил функцйг илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,"Darstellung einer Funktion, implizite",german,,default:german,,,,,{}
+^,,далд функцийг илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Darstellung einer Funktion in der Parameterform-f.,german,,default:german,,,,,{}
+^,,параметр хэлбэрт функцийг илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Darstellung einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайн илэрхийлэл,mongolian,,default:simple,,,,noun,{}
+-,,Darstellung einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулууны илэрхийлэл,mongolian,,default:simple,,,,noun,{}
+-,,Drei-Punkte-Form einer Ebene-f.,german,,default:german,,,,,{}
+^,,3-цэгээр хавтгайг илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Definitionsbereich einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн тодорхойлогдох муж,mongolian,,default:simple,,,,noun,{}
+-,,Definitionslücke-f.,german,,default:german,,,,,{}
+^,,тасралтын цэг,mongolian,,default:simple,,,,noun,{}
+-,,dekadischer Logarithmus-m.,german,,default:german,,,,,{}
+^,,аравтын логарифм,mongolian,,default:simple,,,,noun,{}
+-,,Determinantendarstellung-f.,german,,default:german,,,,,{}
+^,,тодорхойлогчоор илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Differential einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн дифференциал,mongolian,,default:simple,,,,noun,{}
+-,,Differentialgleichung-f.,german,,default:german,,,,,{}
+^,,дифференциал тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Differenzenschema-n.,german,,default:german,,,,,{}
+^,,өөрчлөлтийн схем,mongolian,,default:simple,,,,noun,{}
+-,,Differentiation-f.,german,,default:german,,,,,{}
+^,,дифференциалчлах,mongolian,,default:simple,,,,noun,{}
+-,,differenzierbare Funktion-f.,german,,default:german,,,,,{}
+^,,диффренциалчлагддаг функц,mongolian,,default:simple,,,,noun,{}
+-,,Differenzieren-n.,german,,default:german,,,,,{}
+^,,дифференциалчлах,mongolian,,default:simple,,,,noun,{}
+-,,Differenzvektor-m.,german,,default:german,,,,,{}
+^,,ялгаврын вектор,mongolian,,default:simple,,,,noun,{}
+-,,Division durch einen Skalar-m.,german,,default:german,,,,,{}
+^,,скаляраар хуваах,mongolian,,default:simple,,,,noun,{}
+-,,Diskriminante-f.,german,,default:german,,,,,{}
+^,,дискриминант,mongolian,,default:simple,,,,noun,{}
+-,,dividierte Diffrenzen-n.,german,,default:german,,,,,{}
+^,,хуваасан өөрчлөлтүүд,mongolian,,default:simple,,,,noun,{}
+-,,divergente Folge-f.,german,,default:german,,,,,{}
+^,,үл нийлэх цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Division eines Differenzen-n.,german,,default:german,,,,,{}
+^,,өөрчлөлтийг хуваах,mongolian,,default:simple,,,,noun,{}
+-,,doppelte Nullstelle-f.,german,,default:german,,,,,{}
+^,,давхар шийд,mongolian,,default:simple,,,,noun,{}
+-,,Drehmoment-n.,german,,default:german,,,,,{}
+^,,хүчний момент,mongolian,,default:simple,,,,noun,{}
+-,,Drehsinn eines Winkels-m.,german,,default:german,,,,,{}
+^,,өнцгийн чиглэл,mongolian,,default:simple,,,,noun,{}
+-,,Drei-Punkte-Form einer Ebene-f.,german,,default:german,,,,,{}
+^,,гурван цэгээр илэрхийлэгдэх хавтгайн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Durchschnitt zweier Mengen-Pl.,german,,default:german,,,,,{}
+^,,хоёр олонлогийн огтлолцол,mongolian,,default:simple,,,,noun,{}
+-,,Ebene senkrecht zu einem Vektor-m.,german,,default:german,,,,,{}
+^,,векторт перпендукляр хавтгай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene des Abstandes von einem Punkt-m.,german,,default:german,,,,,{}
+^,,цэгээс хавтгай хүртэлх зай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene des Abstandes von einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулуунаас хавтгай хүртэлх зай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene des Abstandes zweier paralleler Ebenen-Pl.,german,,default:german,,,,,{}
+^,,параллел хоёр хавтгайн хоорондох зай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene der Koordinatendarstellung-f.,german,,default:german,,,,,{}
+^,,координатаар илэрхийлэх хавтгай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene des Normalenverktors-m.,german,,default:german,,,,,{}
+^,,нормал векторын хавтгай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene der Richtungsvektoren-Pl.,german,,default:german,,,,,{}
+^,,чиглүүлэгч векторуудын хавтгай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene der Schnittgerade zweier Ebenen-Pl.,german,,default:german,,,,,{}
+^,,хоёр хавтгайн огтлол шулууны хавтгай,mongolian,,default:simple,,,,noun,{}
+-,,Ebene des Schnittpunktes mit einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,хавтгай шулууны огтлолцох цэг,mongolian,,default:simple,,,,noun,{}
+-,,Ebene der vektoriellen Drei-Punkte-Form-f.,german,,default:german,,,,,{}
+^,,-гурван цэгээр илэрхийлэгдэх хавтгайн вектор хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Effektivwert-m.,german,,default:german,,,,,{}
+^,,эффектив утга,mongolian,,default:simple,,,,noun,{}
+-,,Einheitskreis-m.,german,,default:german,,,,,{}
+^,,нэгж радиустай тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Einheitsvektor-m.,german,,default:german,,,,,{}
+^,,нэгж вектор,mongolian,,default:simple,,,,noun,{}
+-,,elastische Linie-f.,german,,default:german,,,,,{}
+^,,уян хатан /эластик/ муруй,mongolian,,default:simple,,,,noun,{}
+-,,elastisches Federpendel-n.,german,,default:german,,,,,{}
+^,,уян хатан пүршин дүүжин,mongolian,,default:simple,,,,noun,{}
+-,,Elaszitätsmodul-n.,german,,default:german,,,,,{}
+^,,эластик модул,mongolian,,default:simple,,,,noun,{}
+-,,elektrischer Schwingkreis-m.,german,,default:german,,,,,{}
+^,,цахилгаан хэлбэлзлийн хүрээ,mongolian,,default:simple,,,,noun,{}
+-,,elektrisches Netzwerk-m.,german,,default:german,,,,,{}
+^,,цахилгаан сүлжээ,mongolian,,default:simple,,,,noun,{}
+-,,Elemente einer Menge-f.,german,,default:german,,,,,{}
+^,,олонлогийн элементүүд,mongolian,,default:simple,,,,noun,{}
+-,,Ellipse-f.,german,,default:german,,,,,{}
+^,,эллипс,mongolian,,default:simple,,,,noun,{}
+-,,Ellipse der Brennpunkte-Pl.,german,,default:german,,,,,{}
+^,,фокусуудын эллипс,mongolian,,default:simple,,,,noun,{}
+-,,Ellipse der Brennweite-f.,german,,default:german,,,,,{}
+^,,фокусын хоорондох зайн эллипс,mongolian,,default:simple,,,,noun,{}
+-,,Ellipse der Hauptform-f.,german,,default:german,,,,,{}
+^,,эллипсийн ерөнхий томьёо,mongolian,,default:simple,,,,noun,{}
+-,,endliche Menge-f.,german,,default:german,,,,,{}
+^,,төгсгөлөг олонлог,mongolian,,default:simple,,,,noun,{}
+-,,endliches Integrall-n.,german,,default:german,,,,,{}
+^,,төгсгөлөг интеграл,mongolian,,default:simple,,,,noun,{}
+-,,"Energie-f, kinetische",german,,default:german,,,,,{}
+^,,кинетик энерги,mongolian,,default:simple,,,,noun,{}
+-,,Potentielle Energie,german,,default:german,,,,,{}
+^,,потенциал энерги,mongolian,,default:simple,,,,noun,{}
+-,,Energiegroßen-Pl.,german,,default:german,,,,,{}
+^,,энергийн нэгжүүд,mongolian,,default:simple,,,,noun,{}
+-,,Entladung eines Kondensators-m.,german,,default:german,,,,,{}
+^,,цахилгаан хураагуурыг цэнэггүй болгох,mongolian,,default:simple,,,,noun,{}
+-,,Entwicklungspunkt-m.,german,,default:german,,,,,{}
+^,,задаргааны цэг,mongolian,,default:simple,,,,noun,{}
+-,,Euler-Venn-Diagramm-n.,german,,default:german,,,,,{}
+^,,Эйлер-Вений диаграм,mongolian,,default:simple,,,,noun,{}
+-,,Eulerische Zahl-f.,german,,default:german,,,,,{}
+^,,Эйлерийн тоо,mongolian,,default:simple,,,,noun,{}
+-,,Evolute-f.,german,,default:german,,,,,{}
+^,,эволют,mongolian,,default:simple,,,,noun,{}
+-,,Evlvente-f.,german,,default:german,,,,,{}
+^,,эвольвент,mongolian,,default:simple,,,,noun,{}
+-,,Exponent-n.,german,,default:german,,,,,{}
+^,,зэргийн илтгэгч,mongolian,,default:simple,,,,noun,{}
+-,,Exponentialgleichung-f.,german,,default:german,,,,,{}
+^,,илтгэгч тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,"Extremwert-m., allgemeines Kriterium-n.",german,,default:german,,,,,{}
+^,,"экстрем утга, ерөнхий шинжүүр",mongolian,,default:simple,,,,noun,{}
+-,,Faktorregel der Differentialrechnung-f.,german,,default:german,,,,,{}
+^,,Дифференциал тооллын коэффициентийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Faktorregel der Integralrechnung-f.,german,,default:german,,,,,{}
+^,,интеграл тооллын коэффициентийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Federpendel-n.,german,,default:german,,,,,{}
+^,,пүршин дүүжин,mongolian,,default:simple,,,,noun,{}
+-,,Fehlerintegral-n.,german,,default:german,,,,,{}
+^,,алдааны интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Flächenelement-m.,german,,default:german,,,,,{}
+^,,талбайн элемент,mongolian,,default:simple,,,,noun,{}
+-,,Flächenfunktion-f.,german,,default:german,,,,,{}
+^,,тодорхой бус интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Flächeninhalt unter einer Kurve-f.,german,,default:german,,,,,{}
+^,,муруй доорх талбай,mongolian,,default:simple,,,,noun,{}
+-,,Flächeninhalt zwischen zwei Kurven-Pl.,german,,default:german,,,,,{}
+^,,хоёр муруйн хоорондох талбай,mongolian,,default:simple,,,,noun,{}
+-,,Flächenmoment-n.,german,,default:german,,,,,{}
+^,,хөндлөн огтлолын нэгж,mongolian,,default:simple,,,,noun,{}
+-,,Funktion-f.,german,,default:german,,,,,{}
+^,,функц,mongolian,,default:simple,,,,noun,{}
+-,,"Funktion, Abklingsfunktion-f.",german,,default:german,,,,,{}
+^,,буурдаг функц,mongolian,,default:simple,,,,noun,{}
+-,,"Funktion, Ableitung-f.",german,,default:german,,,,,{}
+^,,уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,"Funktion, Areafunktionen-Pl.",german,,default:german,,,,,{}
+^,,гиперболлог урвуу функц,mongolian,,default:simple,,,,noun,{}
+-,,"Funktion, Areakosinus-m.",german,,default:german,,,,,{}
+^,,гиперболлог урвуу косинус,mongolian,,default:simple,,,,noun,{}
+-,,"Funktion, Arkusfunktion-f.",german,,default:german,,,,,{}
+^,,тригонометрийн урвуу функц,mongolian,,default:simple,,,,noun,{}
+-,,konstante Funktion-f.,german,,default:german,,,,,{}
+^,,тогтмол функц,mongolian,,default:simple,,,,noun,{}
+-,,Kosinusfunktion-f.,german,,default:german,,,,,{}
+^,,косинус функц,mongolian,,default:simple,,,,noun,{}
+-,,"Funktion-f., Stetigkeit-f.",german,,default:german,,,,,{}
+^,,тасралтгүй чанар,mongolian,,default:simple,,,,noun,{}
+-,,Gauss,german,,default:german,,,,,{}
+^,,Гаусс,mongolian,,default:simple,,,,noun,{}
+-,,ganze Zahl,german,,default:german,,,,,{}
+^,,бүхэл тоо,mongolian,,default:simple,,,,noun,{}
+-,,gebunden,german,,default:german,,,,,{}
+^,,бэхлэгдсэн,mongolian,,default:simple,,,,noun,{}
+-,,gemischtes Produkt-n.,german,,default:german,,,,,{}
+^,,холимог үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,gleich,german,,default:german,,,,,{}
+^,,тэнцүү ижил,mongolian,,default:simple,,,,noun,{}
+-,,Gegenvektor-m.,german,,default:german,,,,,{}
+^,,эсрэг вектор,mongolian,,default:simple,,,,noun,{}
+-,,Gegenkathete-f.,german,,default:german,,,,,{}
+^,,эсрэг орших катет,mongolian,,default:simple,,,,noun,{}
+-,,Gerade-f.,german,,default:german,,,,,{}
+^,,шулуун,mongolian,,default:simple,,,,noun,{}
+-,,Gerade des Abstandes von einem Punkt-m.,german,,default:german,,,,,{}
+^,,цэгээс шулуун хүртэлх зай,mongolian,,default:simple,,,,noun,{}
+-,,Gerade des Abstandes von einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайгаас шулуун хүртэлх зай,mongolian,,default:simple,,,,noun,{}
+-,,Gerade der Achsenabschnitte-f.,german,,default:german,,,,,{}
+^,,тэнхлэгийн хэрчмүүд,mongolian,,default:simple,,,,noun,{}
+-,,Gerade der speziellen Formen-Pl.,german,,default:german,,,,,{}
+^,,"тухайн хэлбэрүүд, дүрс",mongolian,,default:simple,,,,noun,{}
+-,,gleichseitig,german,,default:german,,,,,{}
+^,,адил талт,mongolian,,default:simple,,,,noun,{}
+-,,Gleichheit von Vektoren-Pl.,german,,default:german,,,,,{}
+^,,векторуудын тэнцүү байх чанар,mongolian,,default:simple,,,,noun,{}
+-,,Gleichungen-Pl.,german,,default:german,,,,,{}
+^,,тэгшитгэлүүд,mongolian,,default:simple,,,,noun,{}
+-,,Gleichungen der Kegelschnitte-Pl.,german,,default:german,,,,,{}
+^,,хоёрдугаар эрэмбийн муруйн тэгшитгэлүүд,mongolian,,default:simple,,,,noun,{}
+-,,Gleichungen einer Ellipse-f.,german,,default:german,,,,,{}
+^,,эллипсийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Gleichung einer Hyperbel-f.,german,,default:german,,,,,{}
+^,,гиперболын тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Gleichungen einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Gleichungen eines Kreises-m.,german,,default:german,,,,,{}
+^,,тойргийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Gleichungen höheren Grades-m.,german,,default:german,,,,,{}
+^,,дээд эрэмбийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,"Gleichungssysteme-Pl., lineare",german,,default:german,,,,,{}
+^,,шугаман тэгшитгэлийн системүүд,mongolian,,default:simple,,,,noun,{}
+-,,"Gleichungssysteme, gliedweise Differentiation-f.",german,,default:german,,,,,{}
+^,,гишүүнчлэн дифференциалчлах,mongolian,,default:simple,,,,noun,{}
+-,,"Gleichungssysteme, Integration-f.",german,,default:german,,,,,{}
+^,,интегралчлах,mongolian,,default:simple,,,,noun,{}
+-,,Glockenkurve-f.,german,,default:german,,,,,{}
+^,,нормаль тархалтын муруй /Гауссын/,mongolian,,default:simple,,,,noun,{}
+-,,Gradmass-m.,german,,default:german,,,,,{}
+^,,хэмжээс,mongolian,,default:simple,,,,noun,{}
+-,,Graph einer Folge-f.,german,,default:german,,,,,{}
+^,,дарааллын граф,mongolian,,default:simple,,,,noun,{}
+-,,Graph einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн граф,mongolian,,default:simple,,,,noun,{}
+-,,graphische Darstellung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийг графикаар илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Gravitation-f.,german,,default:german,,,,,{}
+^,,таталцал,mongolian,,default:simple,,,,noun,{}
+-,,Gravitationskraft-f.,german,,default:german,,,,,{}
+^,,таталцлын хүч,mongolian,,default:simple,,,,noun,{}
+-,,Grenzwert einer Folge-f.,german,,default:german,,,,,{}
+^,,дарааллын хязгаар,mongolian,,default:simple,,,,noun,{}
+-,,Grenzwert einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн хязгаар,mongolian,,default:simple,,,,noun,{}
+-,,Grundintegral-n.,german,,default:german,,,,,{}
+^,,үндсэн интегралууд,mongolian,,default:simple,,,,noun,{}
+-,,"Grundintegrale, uneigentlicher",german,,default:german,,,,,{}
+^,,өргөтгөсөн хязгаар,mongolian,,default:simple,,,,noun,{}
+-,,Hauptform einer Ellipse-f.,german,,default:german,,,,,{}
+^,,эллипсийн ерөнхий томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Hauptform einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулууны ерөнхий томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Hauptform einer Hyperbol-f.,german,,default:german,,,,,{}
+^,,гиперболын ерөнхий томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Hauptform einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын ерөнхий томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Hauptform eines Kreises-m.,german,,default:german,,,,,{}
+^,,тойргын ерөнхий томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Hauptwert eines Winkels-m.,german,,default:german,,,,,{}
+^,,өнцгийн үндсэн утга,mongolian,,default:simple,,,,noun,{}
+-,,Herzkurve-f.,german,,default:german,,,,,{}
+^,,төв муруй,mongolian,,default:simple,,,,noun,{}
+-,,hinreichende Bedingungen für einen relativen Extremwert-m.,german,,default:german,,,,,{}
+^,,экстремумтай байх хүрэлцээтэй нөхцөл,mongolian,,default:simple,,,,noun,{}
+-,,Hochpunkt-m.,german,,default:german,,,,,{}
+^,,оргил цэг,mongolian,,default:simple,,,,noun,{}
+-,,höhere Ableitung-f.,german,,default:german,,,,,{}
+^,,дээд эрэмбийн уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,homogenes lineares Gleichungssystem-n.,german,,default:german,,,,,{}
+^,,нэгэн төрлийн шугаман тэгшитгэлийн систем,mongolian,,default:simple,,,,noun,{}
+-,,Hyperbol-f.,german,,default:german,,,,,{}
+^,,гипербол,mongolian,,default:simple,,,,noun,{}
+-,,Halbachsen-Pl.,german,,default:german,,,,,{}
+^,,хагас тэнхлэгүүд,mongolian,,default:simple,,,,noun,{}
+-,,Hauptform-f.,german,,default:german,,,,,{}
+^,,ерөнхий хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,"Hauptform, Mittelpunktsgleichung-f.",german,,default:german,,,,,{}
+^,,дундаж цэгийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Hyperbolfunktionen-Pl.,german,,default:german,,,,,{}
+^,,гиперболлог функц,mongolian,,default:simple,,,,noun,{}
+-,,Hypotenuse-f.,german,,default:german,,,,,{}
+^,,гипотенуз,mongolian,,default:simple,,,,noun,{}
+-,,ideales Gas-n.,german,,default:german,,,,,{}
+^,,идеал хий,mongolian,,default:simple,,,,noun,{}
+-,,imaginäre Halbachse-f.,german,,default:german,,,,,{}
+^,,хуурмаг тэнхлэг,mongolian,,default:simple,,,,noun,{}
+-,,implizite Darstellung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн далд хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,implizite Differentation-f.,german,,default:german,,,,,{}
+^,,-дифференциалчлах,mongolian,,default:simple,,,,noun,{}
+-,,innere Ableitung-f.,german,,default:german,,,,,{}
+^,,дотоод уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,innere Funktion-f.,german,,default:german,,,,,{}
+^,,дотоод функц,mongolian,,default:simple,,,,noun,{}
+-,,inverse Funktion-f.,german,,default:german,,,,,{}
+^,,урвуу функц,mongolian,,default:simple,,,,noun,{}
+-,,inneres Produkt-n.,german,,default:german,,,,,{}
+^,,дотоод үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,inhomogenes lineares Gleichungssystem,german,,default:german,,,,,{}
+^,,нэгэн төрлийн бус шугаман тэгшилтгэлийн систем,mongolian,,default:simple,,,,noun,{}
+-,,inhomogenes lineares Lösungsverhalten-n.,german,,default:german,,,,,{}
+^,,нэгэн төрлийн бус шугаман шийдийн чанар,mongolian,,default:simple,,,,noun,{}
+-,,inhomogenes lineares Matrizendarstellung-f.,german,,default:german,,,,,{}
+^,,нэгэн төрлийн бус шугаман матрицаар илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,"Integral-n., Arbeitsintegral-n.",german,,default:german,,,,,{}
+^,,интеграл,mongolian,,default:simple,,,,noun,{}
+-,,"Integral-n., bestimmtes",german,,default:german,,,,,{}
+^,,тодорхой интеграл,mongolian,,default:simple,,,,noun,{}
+-,,"Integral-n., unbestimmtes",german,,default:german,,,,,{}
+^,,тодорхой бус интеграл,mongolian,,default:simple,,,,noun,{}
+-,,"Integral-n., uneigentliches",german,,default:german,,,,,{}
+^,,өргөтгөсөн интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Integralrechnung-f.,german,,default:german,,,,,{}
+^,,интеграл тоолол,mongolian,,default:simple,,,,noun,{}
+-,,Integrand-m.,german,,default:german,,,,,{}
+^,,интеграл доорх функц,mongolian,,default:simple,,,,noun,{}
+-,,Integrandfunktion-f.,german,,default:german,,,,,{}
+^,,интеграл доорх функц,mongolian,,default:simple,,,,noun,{}
+-,,Integration als Umkehrung der Differentiation-f.,german,,default:german,,,,,{}
+^,,интегралчлах нь дифференциалчлахын урвуу үйлдэл,mongolian,,default:simple,,,,noun,{}
+-,,Integration der Bewegungsgleichung-f.,german,,default:german,,,,,{}
+^,,хөдөлгөөний тэгшитгэл дэх интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Integration durch Substitution-f.,german,,default:german,,,,,{}
+^,,орлуулах аргаар,mongolian,,default:simple,,,,noun,{}
+-,,Integration durch Potenzreihenentwicklung des Integranden-m.,german,,default:german,,,,,{}
+^,,интеграл доорх функцийг олон гишүүнтэд задлах аргаар,mongolian,,default:simple,,,,noun,{}
+-,,Integration eines Partialbruches-m.,german,,default:german,,,,,{}
+^,,хялбар бутархайг интегралчлах,mongolian,,default:simple,,,,noun,{}
+-,,"Integration, bestimmte",german,,default:german,,,,,{}
+^,,тодорхой интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Integrationsgliedweise-f.,german,,default:german,,,,,{}
+^,,гишүүнчлэн,mongolian,,default:simple,,,,noun,{}
+-,,"Integration-f., numerische",german,,default:german,,,,,{}
+^,,тоон  интеграл,mongolian,,default:simple,,,,noun,{}
+-,,"Integration-f.,  Produktionsintegration-f.",german,,default:german,,,,,{}
+^,,үржвэрийн интеграл,mongolian,,default:simple,,,,noun,{}
+-,,"Integration-f., unbestimmte",german,,default:german,,,,,{}
+^,,тодорхой бус интеграл,mongolian,,default:simple,,,,noun,{}
+-,,Integrationsgrenzen-Pl.,german,,default:german,,,,,{}
+^,,интегралчлах хязгаарууд,mongolian,,default:simple,,,,noun,{}
+-,,Integrationskonstante-f.,german,,default:german,,,,,{}
+^,,интегралын тогтмол,mongolian,,default:simple,,,,noun,{}
+-,,Integrationsmethoden-Pl.,german,,default:german,,,,,{}
+^,,интегралчлах аргууд,mongolian,,default:simple,,,,noun,{}
+-,,Intergrationsregeln-Pl.,german,,default:german,,,,,{}
+^,,интегралчлах дүрмүүд,mongolian,,default:simple,,,,noun,{}
+-,,Integrationsvariable-f.,german,,default:german,,,,,{}
+^,,интегралын хувьсагч,mongolian,,default:simple,,,,noun,{}
+-,,Interpolationspolynom von Newton,german,,default:german,,,,,{}
+^,,Ньютоны интерполяцийн олон гишүүнт,mongolian,,default:simple,,,,noun,{}
+-,,"Intervall, abgeschlossenes",german,,default:german,,,,,{}
+^,,"интервал, хэрчим",mongolian,,default:simple,,,,noun,{}
+-,,"Intervall, endliches",german,,default:german,,,,,{}
+^,,төгсгөлөг интервал,mongolian,,default:simple,,,,noun,{}
+-,,"Intervall, halboffenes",german,,default:german,,,,,{}
+^,,хагас задгай завсарын интервал,mongolian,,default:simple,,,,noun,{}
+-,,"Intervall, offenes",german,,default:german,,,,,{}
+^,,задгай интервал,mongolian,,default:simple,,,,noun,{}
+-,,"Intervall, unendliches",german,,default:german,,,,,{}
+^,,төгсгөлгүй интервал,mongolian,,default:simple,,,,noun,{}
+-,,invers,german,,default:german,,,,,{}
+^,,урвуу,mongolian,,default:simple,,,,noun,{}
+-,,Kapazität eines Kugelkondensators-m.,german,,default:german,,,,,{}
+^,,бөмбөлгөн кондисаторын багтаамж,mongolian,,default:simple,,,,noun,{}
+-,,Kardioide-f.,german,,default:german,,,,,{}
+^,,кардиод,mongolian,,default:simple,,,,noun,{}
+-,,kartesische Koordination-f.,german,,default:german,,,,,{}
+^,,Декартын тэгш өнцөгт координатууд,mongolian,,default:simple,,,,noun,{}
+-,,kartisische Koordinationssystem-n.,german,,default:german,,,,,{}
+^,,Декартын тэгш өнцөгт координатын систем,mongolian,,default:simple,,,,noun,{}
+-,,Kegelschnitte-Pl.,german,,default:german,,,,,{}
+^,,хоёрдугаар эрэмбийн муруйнууд,mongolian,,default:simple,,,,noun,{}
+-,,Kegelstumpf-m.,german,,default:german,,,,,{}
+^,,конусын огтлол,mongolian,,default:simple,,,,noun,{}
+-,,Kettenlinie-f.,german,,default:german,,,,,{}
+^,,гинжийг төгсгөлүүдэд нь бэхэлж үүсгэх муруй,mongolian,,default:simple,,,,noun,{}
+-,,kinetische Energie-f.,german,,default:german,,,,,{}
+^,,кинетик энерги,mongolian,,default:simple,,,,noun,{}
+-,,Kippsspannung-f.,german,,default:german,,,,,{}
+^,,"өөрөө буух, буулгах хүчдэл",mongolian,,default:simple,,,,noun,{}
+-,,kleine Halbachse-f.,german,,default:german,,,,,{}
+^,,жижиг хагас тэнхлэг,mongolian,,default:simple,,,,noun,{}
+-,,Knotenpunkt-m.,german,,default:german,,,,,{}
+^,,зангилааны цэг,mongolian,,default:simple,,,,noun,{}
+-,,Knotenpunktsregel-f.,german,,default:german,,,,,{}
+^,,"графын орой, зангилааны дүрэм",mongolian,,default:simple,,,,noun,{}
+-,,Koeffizientenmatrix-f.,german,,default:german,,,,,{}
+^,,коэффициентийн  матриц,mongolian,,default:simple,,,,noun,{}
+-,,kollineare Vektoren-Pl.,german,,default:german,,,,,{}
+^,,коллинеар векторууд,mongolian,,default:simple,,,,noun,{}
+-,,komplanare Vektoren-Pl.,german,,default:german,,,,,{}
+^,,компланар векторууд,mongolian,,default:simple,,,,noun,{}
+-,,Komponentendasrtellung eines Vektors-m.,german,,default:german,,,,,{}
+^,,векторыг координатаар илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,konkave Kurvenkrümmung-f.,german,,default:german,,,,,{}
+^,,хотгор муруйн муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,konstante Funktionen-Pl.,german,,default:german,,,,,{}
+^,,тогтмол функцууд,mongolian,,default:simple,,,,noun,{}
+-,,Konvergenzbereich einer Potenzreihe-f.,german,,default:german,,,,,{}
+^,,зэрэгт цувааны нийлэлтийн муж,mongolian,,default:simple,,,,noun,{}
+-,,Konvergenzkreis-m.,german,,default:german,,,,,{}
+^,,нийлэлтийн тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Konvergenzkriterien-Pl.,german,,default:german,,,,,{}
+^,,нийлэх шинжүүр,mongolian,,default:simple,,,,noun,{}
+-,,Konvergenzkriterien für Reihen-Pl.,german,,default:german,,,,,{}
+^,,цувааны нийлэх шинж,mongolian,,default:simple,,,,noun,{}
+-,,Konvergenzradius-n.,german,,default:german,,,,,{}
+^,,нийлэх радиус,mongolian,,default:simple,,,,noun,{}
+-,,konvexe Kurvenkrümmung-f.,german,,default:german,,,,,{}
+^,,гүдгэр муруйн муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,Koordinatendarstellung einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайг координатаар илэрхийлэх,mongolian,,default:simple,,,,noun,{}
+-,,Koordinatenlinie-f.,german,,default:german,,,,,{}
+^,,координат муруй,mongolian,,default:simple,,,,noun,{}
+-,,Koordinatentransformation-f.,german,,default:german,,,,,{}
+^,,координатын хувиргалт,mongolian,,default:simple,,,,noun,{}
+-,,Kopplungsbedingung-f.,german,,default:german,,,,,{}
+^,,холбох нөхцөл,mongolian,,default:simple,,,,noun,{}
+-,,Kotangenfunktion-f.,german,,default:german,,,,,{}
+^,,котангенс функц,mongolian,,default:simple,,,,noun,{}
+-,,Krafteck-m.,german,,default:german,,,,,{}
+^,,хүчний гурвалжин,mongolian,,default:simple,,,,noun,{}
+-,,Kräfteparallelogramm-n.,german,,default:german,,,,,{}
+^,,хүчний параллелграм,mongolian,,default:simple,,,,noun,{}
+-,,Kräfteplan-m.,german,,default:german,,,,,{}
+^,,хүчний төлөвлөгөө,mongolian,,default:simple,,,,noun,{}
+-,,Kräftepolygon-n.,german,,default:german,,,,,{}
+^,,хүчний полигон,mongolian,,default:simple,,,,noun,{}
+-,,Kreis-m.,german,,default:german,,,,,{}
+^,,тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Kreis Flächeninhaltes-m.,german,,default:german,,,,,{}
+^,,талбайн тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Kreis der Hauptform-f.,german,,default:german,,,,,{}
+^,,ерөнхий хэлбэрийн тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Kreis der Mittelpunktsgleichung-f.,german,,default:german,,,,,{}
+^,,дундаж цэгийн тэгшитгэлийн тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Kreis der Symmetrieachsen-Pl.,german,,default:german,,,,,{}
+^,,тэгш хэмийн тэгшитгэлүүдийн тойрог,mongolian,,default:simple,,,,noun,{}
+-,,Kreis  Umfang-m.,german,,default:german,,,,,{}
+^,,тойргийн урт,mongolian,,default:simple,,,,noun,{}
+-,,Kreisfrequenz einer Schwingung-f.,german,,default:german,,,,,{}
+^,,хэлбэлзлийн тойргийн давтамж,mongolian,,default:simple,,,,noun,{}
+-,,Kreismittelpunkt-m.,german,,default:german,,,,,{}
+^,,тойргийн төв,mongolian,,default:simple,,,,noun,{}
+-,,Kreuzprodukt-n.,german,,default:german,,,,,{}
+^,,вектор үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Kriechfunktion-f.,german,,default:german,,,,,{}
+^,,монотон буурах функц,mongolian,,default:simple,,,,noun,{}
+-,,Kriterium für kollineare Vektoren-Pl.,german,,default:german,,,,,{}
+^,,векторууд коллинеар байх нөхцөл,mongolian,,default:simple,,,,noun,{}
+-,,Krümmung einer ebenen Kurve-f.,german,,default:german,,,,,{}
+^,,хавтгайн муруйн муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,Krümmung eines Kreises-m.,german,,default:german,,,,,{}
+^,,тойргийн муруйлты,mongolian,,default:simple,,,,noun,{}
+-,,konkave Krümmung,german,,default:german,,,,,{}
+^,,хотгор муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,konvexe Krümmung,german,,default:german,,,,,{}
+^,,гүдгэр муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,Komponenten-Pl.,german,,default:german,,,,,{}
+^,,"координат, компонент",mongolian,,default:simple,,,,noun,{}
+-,,Koordination-f.,german,,default:german,,,,,{}
+^,,координат,mongolian,,default:simple,,,,noun,{}
+-,,kollinear,german,,default:german,,,,,{}
+^,,коллинеар,mongolian,,default:simple,,,,noun,{}
+-,,komplanar,german,,default:german,,,,,{}
+^,,компланар,mongolian,,default:simple,,,,noun,{}
+-,,kubische Parabel-f.,german,,default:german,,,,,{}
+^,,куб парабол,mongolian,,default:simple,,,,noun,{}
+-,,Kugel-f.,german,,default:german,,,,,{}
+^,,бөмбөрцөг,mongolian,,default:simple,,,,noun,{}
+-,,Kugelabschnitt-m.,german,,default:german,,,,,{}
+^,,бөмбөрцгийн сегмент,mongolian,,default:simple,,,,noun,{}
+-,,Kurven-Pl.,german,,default:german,,,,,{}
+^,,муруйнууд,mongolian,,default:simple,,,,noun,{}
+-,,Kurvendiskussion-f.,german,,default:german,,,,,{}
+^,,функцийн шинжилгээ,mongolian,,default:simple,,,,noun,{}
+-,,Kurvenkrümmung-f.,german,,default:german,,,,,{}
+^,,муруйн муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,Kurventangente-f.,german,,default:german,,,,,{}
+^,,муруйн шүргэгч,mongolian,,default:simple,,,,noun,{}
+-,,leere Menge-f.,german,,default:german,,,,,{}
+^,,хоосон олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Leibnizsches Konvergenzkriterium für alternierende Reihen-Pl.,german,,default:german,,,,,{}
+^,,тэмдэг цөөлжсөн цувааны нийлэлтийн тухай Лейбницийн шинжүүр,mongolian,,default:simple,,,,noun,{}
+-,,Leistung eines Wechselstroms-m.,german,,default:german,,,,,{}
+^,,хувьсах гүйдлийн хүчин чадал,mongolian,,default:simple,,,,noun,{}
+-,,Leitlinie eines Wechselstroms-m.,german,,default:german,,,,,{}
+^,,хувьсах гүйдлийн шугаман директрис,mongolian,,default:simple,,,,noun,{}
+-,,Leitlinie einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын директрис,mongolian,,default:simple,,,,noun,{}
+-,,linare Funktionen-Pl.,german,,default:german,,,,,{}
+^,,шугаман функцүүд,mongolian,,default:simple,,,,noun,{}
+-,,linare Gleichungen-Pl.,german,,default:german,,,,,{}
+^,,шугаман тэгшитгэлүүд,mongolian,,default:simple,,,,noun,{}
+-,,linare Gleichungssystem-n.,german,,default:german,,,,,{}
+^,,шугаман тэгшитгэлийн систем,mongolian,,default:simple,,,,noun,{}
+-,,lineares Mittelwert-m.,german,,default:german,,,,,{}
+^,,шугаман дундаж,mongolian,,default:simple,,,,noun,{}
+-,,lineares Gleichungssystem-n.,german,,default:german,,,,,{}
+^,,шугаман тэгшилтгэлийн систем,mongolian,,default:simple,,,,noun,{}
+-,,lineares Gleichungssystem der äquivalenten Umformungen-Pl.,german,,default:german,,,,,{}
+^,,шугаман тэгшилтгэлийн системийн эквивалент хувиргалтууд,mongolian,,default:simple,,,,noun,{}
+-,,Linkskrümmung-f.,german,,default:german,,,,,{}
+^,,зүүн муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,Linearisierung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийг шугаман хэлбэрт шилжүүлэх,mongolian,,default:simple,,,,noun,{}
+-,,Linienelement-m.,german,,default:german,,,,,{}
+^,,шугаман элемент,mongolian,,default:simple,,,,noun,{}
+-,,linienflüchtiger Vektor-m.,german,,default:german,,,,,{}
+^,,чиглэлийнхээ дагуу чөлөөт вектор,mongolian,,default:simple,,,,noun,{}
+-,,Linkskrümmung-f.,german,,default:german,,,,,{}
+^,,зүүн муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,linksseitige Ableitung-f.,german,,default:german,,,,,{}
+^,,зүүн өрөөсгөл уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Logarithmentafel-f.,german,,default:german,,,,,{}
+^,,логарифмын хүснэгт,mongolian,,default:simple,,,,noun,{}
+-,,logarithmische Ableitung-f.,german,,default:german,,,,,{}
+^,,логарифм уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,Logarithmusgleichung-f.,german,,default:german,,,,,{}
+^,,логарифм тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,logarithmische Reihen-Pl.,german,,default:german,,,,,{}
+^,,логарифм цуваанууд,mongolian,,default:simple,,,,noun,{}
+-,,Logarithmus-m.,german,,default:german,,,,,{}
+^,,логарифм,mongolian,,default:simple,,,,noun,{}
+-,,Logarithmus naturalis,german,,default:german,,,,,{}
+^,,натураль логарифм,mongolian,,default:simple,,,,noun,{}
+-,,Logarithmus binarär,german,,default:german,,,,,{}
+^,,"бинар, хоёртын логарифм",mongolian,,default:simple,,,,noun,{}
+-,,Logarithmus dekadischer,german,,default:german,,,,,{}
+^,,аравтын логарифм,mongolian,,default:simple,,,,noun,{}
+-,,lokaler Extremwert-m.,german,,default:german,,,,,{}
+^,,экстрем утга,mongolian,,default:simple,,,,noun,{}
+-,,"Lösung-f., triviale",german,,default:german,,,,,{}
+^,,илэрхий шийд,mongolian,,default:simple,,,,noun,{}
+-,,Lösungsmenge-f.,german,,default:german,,,,,{}
+^,,шийдийн олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Lösungsmenge einer Ungleichung-f.,german,,default:german,,,,,{}
+^,,тэнцэтгэл бишийн шийдийн олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Lösungsmenge eines linearen Gleichungssystems-n.,german,,default:german,,,,,{}
+^,,шугаман тэгшитгэлийн системийн шийдийн олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Lösungsvektor-m.,german,,default:german,,,,,{}
+^,,шийд вектор,mongolian,,default:simple,,,,noun,{}
+-,,Mac Laurinsche Reihe-f.,german,,default:german,,,,,{}
+^,,Маклораны цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Mac Laurinsche Polynom-n.,german,,default:german,,,,,{}
+^,,Маклораны олон гишүүнт,mongolian,,default:simple,,,,noun,{}
+-,,Mantelfläche eines Kegelstumpfes-m.,german,,default:german,,,,,{}
+^,,конусын огтлолын гадаргуугийн талбай,mongolian,,default:simple,,,,noun,{}
+-,,Mantelfläche eines Rotationskörpers-m.,german,,default:german,,,,,{}
+^,,эргэлтийн биеийн гадаргуугийн талбай,mongolian,,default:simple,,,,noun,{}
+-,,Mantelfläche eines Rotationsparaboliods-m.,german,,default:german,,,,,{}
+^,,эргэлтийн параболойдын  гадаргуугийн талбай,mongolian,,default:simple,,,,noun,{}
+-,,Maschenregel-f.,german,,default:german,,,,,{}
+^,,хэлхээний дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Massenelement-m.,german,,default:german,,,,,{}
+^,,массын элемент,mongolian,,default:simple,,,,noun,{}
+-,,Massenträgeheitsmoment-n.,german,,default:german,,,,,{}
+^,,инерцийн момент,mongolian,,default:simple,,,,noun,{}
+-,,Massenträgheitsmoment einer Kugel-f.,german,,default:german,,,,,{}
+^,,бөмбөлгийн инерцийн момент,mongolian,,default:simple,,,,noun,{}
+-,,Massenträgheitsmoment einer Scheibe-f.,german,,default:german,,,,,{}
+^,,хавтангийн инерцийн момент,mongolian,,default:simple,,,,noun,{}
+-,,Massenträgheitsmoment eines Rotationsparaboloids-n.,german,,default:german,,,,,{}
+^,,эргэлтийн параболойдын инерцийн момент,mongolian,,default:simple,,,,noun,{}
+-,,Massenträgheitsmoment eines Stabes-m.,german,,default:german,,,,,{}
+^,,савааны инерцийн момент,mongolian,,default:simple,,,,noun,{}
+-,,Massenträgeheitsmoment der Oberfläche-f.,german,,default:german,,,,,{}
+^,,гадаргуун инерцийн момент,mongolian,,default:simple,,,,noun,{}
+-,,Matrix-f.,german,,default:german,,,,,{}
+^,,матриц,mongolian,,default:simple,,,,noun,{}
+-,,Matrizendarstellung eines linearen Gleichungssystem-n.,german,,default:german,,,,,{}
+^,,шугаман тэгшитгэлийн системийн мартиц хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Matrizenprodukt-n.,german,,default:german,,,,,{}
+^,,матриц үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Maximum-n., relatives",german,,default:german,,,,,{}
+^,,"харьцангуй, максимум",mongolian,,default:simple,,,,noun,{}
+-,,mehrfache Nullstelle-f.,german,,default:german,,,,,{}
+^,,давхар язгуур,mongolian,,default:simple,,,,noun,{}
+-,,Menge-f.,german,,default:german,,,,,{}
+^,,олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Menge der ganzen Zahlen-Pl.,german,,default:german,,,,,{}
+^,,бүхэл тоон олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Menge der natürlcihen Zahlen-Pl.,german,,default:german,,,,,{}
+^,,натураль тоон олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Menge der rationalen Zahlen-Pl.,german,,default:german,,,,,{}
+^,,рациональ тоон олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Menge der reelen Zahlen-Pl.,german,,default:german,,,,,{}
+^,,бодит тоон олонлог,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Differenzmenge-f.",german,,default:german,,,,,{}
+^,,олонлогийн ялгавар,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Durchschnitt von Mengen-Pl.",german,,default:german,,,,,{}
+^,,"олонлогийн огтлолцол, огтлол",mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Element einer Menge-f.",german,,default:german,,,,,{}
+^,,олонлогийн элемент,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Lösungsmenge-f.",german,,default:german,,,,,{}
+^,,олонлогийн шийд,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Restmenge-f.",german,,default:german,,,,,{}
+^,,олонлогийн үлдэц,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Schnittmenge-f.",german,,default:german,,,,,{}
+^,,"олонлогийн огтлолцол, огтлол",mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Teilmenge-f.",german,,default:german,,,,,{}
+^,,дэд олонлог,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, unendlich",german,,default:german,,,,,{}
+^,,төгсгөлгүй байх,mongolian,,default:simple,,,,noun,{}
+-,,"Menge, Vereinigung von Mengen-Pl.",german,,default:german,,,,,{}
+^,,олонлогийн нэгдэл,mongolian,,default:simple,,,,noun,{}
+-,,Mengenoperationen-Pl.,german,,default:german,,,,,{}
+^,,олонлог дээрх үйлдлүүд,mongolian,,default:simple,,,,noun,{}
+-,,"Minimun,relatives",german,,default:german,,,,,{}
+^,,харьцангүй минимум,mongolian,,default:simple,,,,noun,{}
+-,,Mittelpunktsellipse-f.,german,,default:german,,,,,{}
+^,,элипсийн дундаж цэг,mongolian,,default:simple,,,,noun,{}
+-,,Mittelpunktkreis-m.,german,,default:german,,,,,{}
+^,,тойргын дундаж цэг,mongolian,,default:simple,,,,noun,{}
+-,,Mittelpunktsgleichung einer Ellipse-f.,german,,default:german,,,,,{}
+^,,элипсийн дундаж цэгийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Mittelpunktsgleichung einer Hyperbel-f.,german,,default:german,,,,,{}
+^,,гиперболын дундаж цэгийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Moment einer Kraft-f.,german,,default:german,,,,,{}
+^,,хүчний момент,mongolian,,default:simple,,,,noun,{}
+-,,Momentanbeschleunigung-f.,german,,default:german,,,,,{}
+^,,агшин зуурын хурд,mongolian,,default:simple,,,,noun,{}
+-,,Momentangeschwindigkeit-f.,german,,default:german,,,,,{}
+^,,агшин зуурын хурд,mongolian,,default:simple,,,,noun,{}
+-,,monotone Funktion-f.,german,,default:german,,,,,{}
+^,,монотон функц,mongolian,,default:simple,,,,noun,{}
+-,,monoton fallende Funktion-f.,german,,default:german,,,,,{}
+^,,монотон буурах функц,mongolian,,default:simple,,,,noun,{}
+-,,monoton wachsende Funktion-f.,german,,default:german,,,,,{}
+^,,монотон өсөх функц,mongolian,,default:simple,,,,noun,{}
+-,,Monotonie-f.,german,,default:german,,,,,{}
+^,,монот,mongolian,,default:simple,,,,noun,{}
+-,,Multiplikation zweier Vektoren-Pl.,german,,default:german,,,,,{}
+^,,хоёр векторын үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Multiplikation eines Vektors mit einem Skalar-n.,german,,default:german,,,,,{}
+^,,векторыг скаляраар үржүүлэх,mongolian,,default:simple,,,,noun,{}
+-,,"Multiplikation, äußere",german,,default:german,,,,,{}
+^,,гадаад үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Multiplikation, gemischte",german,,default:german,,,,,{}
+^,,холимог үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Multiplikation, innere",german,,default:german,,,,,{}
+^,,дотоод үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Multiplikation, skalare",german,,default:german,,,,,{}
+^,,скаляр үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Multiplikation, vektorielle",german,,default:german,,,,,{}
+^,,вектор үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Nährungsfunktion-f.,german,,default:german,,,,,{}
+^,,ойролцоо функц,mongolian,,default:simple,,,,noun,{}
+-,,Nährungspolynome einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн ойролцоо олон гишүүнт,mongolian,,default:simple,,,,noun,{}
+-,,Nährungspolynome wichtiger elementarer Funktionen-Pl.,german,,default:german,,,,,{}
+^,,элементар функцийн ойролцоо гишүүнт,mongolian,,default:simple,,,,noun,{}
+-,,natürlicher Logarithmus-m.,german,,default:german,,,,,{}
+^,,натураль логарифм,mongolian,,default:simple,,,,noun,{}
+-,,natürliche Zahl,german,,default:german,,,,,{}
+^,,натураль тоо,mongolian,,default:simple,,,,noun,{}
+-,,Nebenbedingung-f.,german,,default:german,,,,,{}
+^,,хязгаарлалт,mongolian,,default:simple,,,,noun,{}
+-,,"Newton, Interpolationspolynom-n.",german,,default:german,,,,,{}
+^,,"Ньютон, интерполяц олон гишүүнт",mongolian,,default:simple,,,,noun,{}
+-,,"Newton,Tangentenverfahren-n.",german,,default:german,,,,,{}
+^,,Ньютоны арга,mongolian,,default:simple,,,,noun,{}
+-,,nichtäquivalente Umformungen einer Gleichung-f.,german,,default:german,,,,,{}
+^,,тэгшитгэлийн ижил бус (тэнцүү чанартай бус) хувиргалт,mongolian,,default:simple,,,,noun,{}
+-,,Normale-f.,german,,default:german,,,,,{}
+^,,хэвийн,mongolian,,default:simple,,,,noun,{}
+-,,Normalengleichung-f.,german,,default:german,,,,,{}
+^,,нормал тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Normalenvektor einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайн нормал вектор,mongolian,,default:simple,,,,noun,{}
+-,,Normalform einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулууны нормал хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,notwendige Bedingung für einen relativen Extremwert-m.,german,,default:german,,,,,{}
+^,,экстремтай байх гарцаагүй нөхцөл,mongolian,,default:simple,,,,noun,{}
+-,,Nullfolge-f.,german,,default:german,,,,,{}
+^,,тэг дараалал,mongolian,,default:simple,,,,noun,{}
+-,,Nullphasenwinkel-m.,german,,default:german,,,,,{}
+^,,тэг фаз,mongolian,,default:simple,,,,noun,{}
+-,,Nullstelle-f.,german,,default:german,,,,,{}
+^,,язгуур,mongolian,,default:simple,,,,noun,{}
+-,,Nullstellen einer Polynomfunktion-f.,german,,default:german,,,,,{}
+^,,олон гишүүнт функцийн язгуур,mongolian,,default:simple,,,,noun,{}
+-,,Nullvektor-m.,german,,default:german,,,,,{}
+^,,тэг вектор,mongolian,,default:simple,,,,noun,{}
+-,,"numerische Integration, Simpsonsche Formel-f.",german,,default:german,,,,,{}
+^,,"тоон интегралчлал, Симпсоны томьёо",mongolian,,default:simple,,,,noun,{}
+-,,"numerische Integration, Trapezformel-f.",german,,default:german,,,,,{}
+^,,"тоон интегралчлал, трапецын томьёо",mongolian,,default:simple,,,,noun,{}
+-,,Oberfläche einer Kugel-f.,german,,default:german,,,,,{}
+^,,бөмбөрцгийн гадаргуу,mongolian,,default:simple,,,,noun,{}
+-,,Obersumme-f.,german,,default:german,,,,,{}
+^,,дээд нийлбэр,mongolian,,default:simple,,,,noun,{}
+-,,offenes Intervall-n.,german,,default:german,,,,,{}
+^,,задгай интервал,mongolian,,default:simple,,,,noun,{}
+-,,Öffnung einer Parabel-f.,german,,default:german,,,,,{}
+^,,"параболын цэгийн ординат-у, кординат",mongolian,,default:simple,,,,noun,{}
+-,,Ordinate eines Punktes-m.,german,,default:german,,,,,{}
+^,,ортогональ векторууд,mongolian,,default:simple,,,,noun,{}
+-,,orthogonal,german,,default:german,,,,,{}
+^,,ортогональ,mongolian,,default:simple,,,,noun,{}
+-,,orthogonale Vektoren-Pl.,german,,default:german,,,,,{}
+^,,ортонормчлогдсон векторууд,mongolian,,default:simple,,,,noun,{}
+-,,orthonomierte Basis-f.,german,,default:german,,,,,{}
+^,,ортонормчлогдсон суурь,mongolian,,default:simple,,,,noun,{}
+-,,Ortsvektor-m.,german,,default:german,,,,,{}
+^,,радиус вектор,mongolian,,default:simple,,,,noun,{}
+-,,Parallelpiped-n.,german,,default:german,,,,,{}
+^,,параллелопипед,mongolian,,default:simple,,,,noun,{}
+-,,"p, q-Formel-f.",german,,default:german,,,,,{}
+^,,"p, q томьёо",mongolian,,default:simple,,,,noun,{}
+-,,Parabel-f.,german,,default:german,,,,,{}
+^,,парабол,mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Brennpunkt-m.",german,,default:german,,,,,{}
+^,,"парабол, фокус",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Brennweite-f.",german,,default:german,,,,,{}
+^,,"парабол, фокусын хоорондох зай",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Hauptform-f.",german,,default:german,,,,,{}
+^,,"парабол, үндсэн хэлбэр",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, kubische",german,,default:german,,,,,{}
+^,,"парабол, куб",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Leitlinie-f.",german,,default:german,,,,,{}
+^,,"парабол, директрис",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Parameter p-m.",german,,default:german,,,,,{}
+^,,"парабол, параметр",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Produktform-f.",german,,default:german,,,,,{}
+^,,"парабол, үржвэрийн хэлбэр",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Scheitelgleichung-f.",german,,default:german,,,,,{}
+^,,"парабол, оройн тэгшитгэл",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Scheitelpunkt-m.",german,,default:german,,,,,{}
+^,,"парабол, муруйн оройн цэг",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Scheitelpunktsform-f.",german,,default:german,,,,,{}
+^,,"парабол, муруйн оройн цэг",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, spezielle Formen-Pl.",german,,default:german,,,,,{}
+^,,"парабол, тухайн хэлбэрүүд",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, Symmetriachse-f.",german,,default:german,,,,,{}
+^,,"парабол, тэгш хэмийн тэнхлэг",mongolian,,default:simple,,,,noun,{}
+-,,"Parabel, parallele Geraden-Pl.",german,,default:german,,,,,{}
+^,,"парабол, параллель шулуунууд",mongolian,,default:simple,,,,noun,{}
+-,,Parameterdarstellung einer Geraden (vektoriell)-f.,german,,default:german,,,,,{}
+^,,шулууны хавтгайн параметр хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Parameterdarstellung einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайн параметр илэрхийлэл,mongolian,,default:simple,,,,noun,{}
+-,,Partialbruch-m.,german,,default:german,,,,,{}
+^,,хялбар бутархай,mongolian,,default:simple,,,,noun,{}
+-,,"Partialbruch, Integration-f.",german,,default:german,,,,,{}
+^,,"хялбар бутархай, интегралчлал",mongolian,,default:simple,,,,noun,{}
+-,,Partialsumme-f.,german,,default:german,,,,,{}
+^,,хэсгийн нийлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Partialsummenfolge-f.,german,,default:german,,,,,{}
+^,,хэсгийн нийлбэрийн цуваа,mongolian,,default:simple,,,,noun,{}
+-,,partielle Integration-f.,german,,default:german,,,,,{}
+^,,хэсэгчлэн интегралчлах,mongolian,,default:simple,,,,noun,{}
+-,,Pascalsches Dreieck-n.,german,,default:german,,,,,{}
+^,,Паскалын гурвалжин,mongolian,,default:simple,,,,noun,{}
+-,,Periode-f.,german,,default:german,,,,,{}
+^,,үе,mongolian,,default:simple,,,,noun,{}
+-,,kleinste Periode,german,,default:german,,,,,{}
+^,,хамгийн бага үе,mongolian,,default:simple,,,,noun,{}
+-,,primitive Periode,german,,default:german,,,,,{}
+^,,"жирийн, хялбар үе",mongolian,,default:simple,,,,noun,{}
+-,,Periodenintervall-n.,german,,default:german,,,,,{}
+^,,"үеийн интервал, зай завсар",mongolian,,default:simple,,,,noun,{}
+-,,periodische Funktionen-Pl.,german,,default:german,,,,,{}
+^,,үет функц,mongolian,,default:simple,,,,noun,{}
+-,,Periodizität-f.,german,,default:german,,,,,{}
+^,,үет,mongolian,,default:simple,,,,noun,{}
+-,,Phase-f.,german,,default:german,,,,,{}
+^,,фаз,mongolian,,default:simple,,,,noun,{}
+-,,Phasenverschiebung-f.,german,,default:german,,,,,{}
+^,,фазын зөөлт,mongolian,,default:simple,,,,noun,{}
+-,,Phasenwinkel-m.,german,,default:german,,,,,{}
+^,,фазын өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,physikalischer Vektor-m.,german,,default:german,,,,,{}
+^,,физикийн вектор туйл,mongolian,,default:simple,,,,noun,{}
+-,,Pol-n.,german,,default:german,,,,,{}
+^,,туйл,mongolian,,default:simple,,,,noun,{}
+-,,Pol mit Vorzeichenwechsel-m.,german,,default:german,,,,,{}
+^,,тэмдэг солбисон туйл,mongolian,,default:simple,,,,noun,{}
+-,,Pol ohne Vorzeichenwechsel-m.,german,,default:german,,,,,{}
+^,,тэмдэг солбиогүй туйл,mongolian,,default:simple,,,,noun,{}
+-,,Polarkoordinaten-Pl.,german,,default:german,,,,,{}
+^,,туйлын координат,mongolian,,default:simple,,,,noun,{}
+-,,Polarkoordinatenpapier-n.,german,,default:german,,,,,{}
+^,,туйлын координатын цаас,mongolian,,default:simple,,,,noun,{}
+-,,Polgerade-f.,german,,default:german,,,,,{}
+^,,туйлын шулуун,mongolian,,default:simple,,,,noun,{}
+-,,"Polynom, Interpolationspolynom-n.",german,,default:german,,,,,{}
+^,,"олон гишүүнт, интерполяц олон гишүүнт",mongolian,,default:simple,,,,noun,{}
+-,,"Pol, Nährungspolynom-n.",german,,default:german,,,,,{}
+^,,ойролцоо олон гишүүнт,mongolian,,default:simple,,,,noun,{}
+-,,reduziertes Pol,german,,default:german,,,,,{}
+^,,хураагдах туйл,mongolian,,default:simple,,,,noun,{}
+-,,Polynomdivision-f.,german,,default:german,,,,,{}
+^,,олон гишүүнтийг хуваах,mongolian,,default:simple,,,,noun,{}
+-,,Polynomfunktion-f.,german,,default:german,,,,,{}
+^,,"полином, олон гишүүнт",mongolian,,default:simple,,,,noun,{}
+-,,Potenzfunktion-f.,german,,default:german,,,,,{}
+^,,зэрэгт функц,mongolian,,default:simple,,,,noun,{}
+-,,"Polynomfunktion, Linearfunktion-f.",german,,default:german,,,,,{}
+^,,"олон гишүүнтийн функц, шугаман функц",mongolian,,default:simple,,,,noun,{}
+-,,"Polynomfunktion, Nullstellen-Pl.",german,,default:german,,,,,{}
+^,,"олон гишүүнтийн функц, язгуур",mongolian,,default:simple,,,,noun,{}
+-,,"Polynomfunktion, Produktdarstellung-f.",german,,default:german,,,,,{}
+^,,үржвэрийн хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Polynomgrad-m.,german,,default:german,,,,,{}
+^,,олон гишүүнтийн зэрэг,mongolian,,default:simple,,,,noun,{}
+-,,Polynomkoeffizient-f.,german,,default:german,,,,,{}
+^,,олон гишүүнтийн коэффициент,mongolian,,default:simple,,,,noun,{}
+-,,Potentialdifferenz-f.,german,,default:german,,,,,{}
+^,,олон гишүүнтийн ялгавар,mongolian,,default:simple,,,,noun,{}
+-,,Potenz-f.,german,,default:german,,,,,{}
+^,,зэрэгт,mongolian,,default:simple,,,,noun,{}
+-,,Potenzfunktionen-Pl.,german,,default:german,,,,,{}
+^,,зэрэгт функц,mongolian,,default:simple,,,,noun,{}
+-,,Potenzregel der Differenzialrechnung-f.,german,,default:german,,,,,{}
+^,,зэрэгт функцийг дифференциалчлах,mongolian,,default:simple,,,,noun,{}
+-,,Potenzreihen-Pl.,german,,default:german,,,,,{}
+^,,зэрэгт цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Potenzreihen der wichtigsten Funktionen-Pl.,german,,default:german,,,,,{}
+^,,"зэрэгт цуваа, гол функцүүд",mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen, Anwendungen-Pl.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан хэрэглээ,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen, beständig konvergierende",german,,default:german,,,,,{}
+^,,бараг нийлдэг зэрэгт цуваа,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen, Eigenschaften-Pl.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан чанарууд,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen, Entwicklungspunkt-m.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан задаргааны цэг,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen,Entwicklungszentrum-n.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан задаргааны төв,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen,Konvergenzbereich-m.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан нийлэмж муж,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen,Konvergenzenkreis-m.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан нийлэх хүрээ,mongolian,,default:simple,,,,noun,{}
+-,,"Potenzreihen,Konvergenzradius-m.",german,,default:german,,,,,{}
+^,,зэрэгт цуваан нийлэх радиус,mongolian,,default:simple,,,,noun,{}
+-,,Potenzreihenentwicklung einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийг олон гишүүнтээр задлах,mongolian,,default:simple,,,,noun,{}
+-,,Produktform einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын үржвэр хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Produktintegration-f.,german,,default:german,,,,,{}
+^,,үржвэрийг интегралчлах,mongolian,,default:simple,,,,noun,{}
+-,,Produktregel-f.,german,,default:german,,,,,{}
+^,,үржвэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Projektion eines Vektors auf einen zweiten Vektor-m.,german,,default:german,,,,,{}
+^,,2 дахь вектор дахь векторын проекц,mongolian,,default:simple,,,,noun,{}
+-,,Punktsymmetrie-f.,german,,default:german,,,,,{}
+^,,цэгийн тэгш хэмт,mongolian,,default:simple,,,,noun,{}
+-,,quadratisch,german,,default:german,,,,,{}
+^,,квадрат,mongolian,,default:simple,,,,noun,{}
+-,,quadratische Funktion-f.,german,,default:german,,,,,{}
+^,,квадрат функц,mongolian,,default:simple,,,,noun,{}
+-,,quadratische Gleichung-f.,german,,default:german,,,,,{}
+^,,квадрат тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,quadratische Matrix-f.,german,,default:german,,,,,{}
+^,,квадрат матриц,mongolian,,default:simple,,,,noun,{}
+-,,quadratischer Mittelwert-m.,german,,default:german,,,,,{}
+^,,квадрат дундаж утга,mongolian,,default:simple,,,,noun,{}
+-,,quadratisches lineares Gleichungssystem,german,,default:german,,,,,{}
+^,,квадрат шугаман тэгшитгэлийн систес,mongolian,,default:simple,,,,noun,{}
+-,,quadratische Koeffizientenmatrix,german,,default:german,,,,,{}
+^,,квадрат коэффициентийн матриц,mongolian,,default:simple,,,,noun,{}
+-,,Quotientenkriterium-n.,german,,default:german,,,,,{}
+^,,Даламберийн шинжүүр,mongolian,,default:simple,,,,noun,{}
+-,,Quotientenregel-f.,german,,default:german,,,,,{}
+^,,ноогдворын пүрэм,mongolian,,default:simple,,,,noun,{}
+-,,radioaktiver Zerfall-m.,german,,default:german,,,,,{}
+^,,цөмийн задрал,mongolian,,default:simple,,,,noun,{}
+-,,Radius-m.,german,,default:german,,,,,{}
+^,,радиус,mongolian,,default:simple,,,,noun,{}
+-,,Randextremwert-m.,german,,default:german,,,,,{}
+^,,захын экстрем утга,mongolian,,default:simple,,,,noun,{}
+-,,Randwert-m.,german,,default:german,,,,,{}
+^,,захын утга,mongolian,,default:simple,,,,noun,{}
+-,,rationale Zahl,german,,default:german,,,,,{}
+^,,рациональ тоо,mongolian,,default:simple,,,,noun,{}
+-,,Rechengesetze für Skalarprodukte-Pl.,german,,default:german,,,,,{}
+^,,скаляр үржвэрийн бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechengesetze für Spatprodukte-Pl.,german,,default:german,,,,,{}
+^,,холимог үржвэрийн бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechengesetze für Vektorprodukte-Pl.,german,,default:german,,,,,{}
+^,,вектор үржвэрийн бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechenregeln für Grenzwerte von Funktionen-Pl.,german,,default:german,,,,,{}
+^,,функцийн хязгаар бодох дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechenregeln für Logarithmen-Pl.,german,,default:german,,,,,{}
+^,,логарифм функцийн бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechenregeln für Potenzen-n.,german,,default:german,,,,,{}
+^,,зэрэгт функцийн бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechenregeln für reelle Zahlen-Pl.,german,,default:german,,,,,{}
+^,,бодит тооны бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechenregeln für Vektoren-Pl.,german,,default:german,,,,,{}
+^,,векторын бодолтын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Rechtkrümmung-f.,german,,default:german,,,,,{}
+^,,баруун муруйлт,mongolian,,default:simple,,,,noun,{}
+-,,rechtseitige Ableitung-f.,german,,default:german,,,,,{}
+^,,баруун өрөөсгөл уламжлал,mongolian,,default:simple,,,,noun,{}
+-,,rechtwinklig,german,,default:german,,,,,{}
+^,,тэгш өнцөгт,mongolian,,default:simple,,,,noun,{}
+-,,rechtwinklige Hyperbel-f.,german,,default:german,,,,,{}
+^,,тэгш өнцөгт гипербол,mongolian,,default:simple,,,,noun,{}
+-,,rechtwinkige Koordination-f.,german,,default:german,,,,,{}
+^,,тэгш өнцөгтийн координат,mongolian,,default:simple,,,,noun,{}
+-,,rechtwinkliges Koordinatensystem-n.,german,,default:german,,,,,{}
+^,,тэгш өнцөгт координатын систем,mongolian,,default:simple,,,,noun,{}
+-,,reduziertes Polynom-n.,german,,default:german,,,,,{}
+^,,олон гишүүнт,mongolian,,default:simple,,,,noun,{}
+-,,reelle Halbachse-f.,german,,default:german,,,,,{}
+^,,бодит хагас тэнхлэг,mongolian,,default:simple,,,,noun,{}
+-,,Regel von Sarrus,german,,default:german,,,,,{}
+^,,Сарриусын дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., absolut konvergente",german,,default:german,,,,,{}
+^,,"цуваа, абсолют нийлэлт",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., bestimmt divergente",german,,default:german,,,,,{}
+^,,"цуваа, тодорхой сарнидаг",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., Bildungsgesetz-n.",german,,default:german,,,,,{}
+^,,"цуваа,томьёо",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., binomische",german,,default:german,,,,,{}
+^,,"цуваа, биномын",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., divergente",german,,default:german,,,,,{}
+^,,"цуваа, сарнидаг",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., konvergente",german,,default:german,,,,,{}
+^,,"цуваа, нийлэх",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., Summenwert-m.",german,,default:german,,,,,{}
+^,,"цуваа, нийлбэр утга",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., unendliche",german,,default:german,,,,,{}
+^,,"цуваа, төгсгөлгүй",mongolian,,default:simple,,,,noun,{}
+-,,"Reihe-f., Zahlenreihe-f.",german,,default:german,,,,,{}
+^,,"цуваа, тоон цуваа",mongolian,,default:simple,,,,noun,{}
+-,,Reihen der Arkusfunktionen-Pl.,german,,default:german,,,,,{}
+^,,тригинометрийн урвуу функцийн цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Reihen der Hyperbelfunktionen-Pl.,german,,default:german,,,,,{}
+^,,гипербол функцийн цуваа,mongolian,,default:simple,,,,noun,{}
+-,,relative Extremwerte-Pl.,german,,default:german,,,,,{}
+^,,харьцангуй экстрем утга,mongolian,,default:simple,,,,noun,{}
+-,,relatives Maximum-n.,german,,default:german,,,,,{}
+^,,орчны максимум,mongolian,,default:simple,,,,noun,{}
+-,,relatives Minimum-n.,german,,default:german,,,,,{}
+^,,орчны минимум,mongolian,,default:simple,,,,noun,{}
+-,,reelle Zahl,german,,default:german,,,,,{}
+^,,бодит тоо,mongolian,,default:simple,,,,noun,{}
+-,,Relativkoordination-f.,german,,default:german,,,,,{}
+^,,харьцангуй координат,mongolian,,default:simple,,,,noun,{}
+-,,Resonanzfall-m.,german,,default:german,,,,,{}
+^,,хариу үйлдэл,mongolian,,default:simple,,,,noun,{}
+-,,Restgliedabschätzung-f.,german,,default:german,,,,,{}
+^,,зэрэгт цуваан үлдэгдэл гишүүн,mongolian,,default:simple,,,,noun,{}
+-,,Restmenge-f.,german,,default:german,,,,,{}
+^,,олонлогийн үлдэц,mongolian,,default:simple,,,,noun,{}
+-,,Resultierende-f.,german,,default:german,,,,,{}
+^,,үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Resultierende eines ebenen Kräftesystems-n.,german,,default:german,,,,,{}
+^,,хавтгайн хүчний системийн үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Resultierende, Schwingung-f.",german,,default:german,,,,,{}
+^,,"үржвэр, хэлбэлзлийн",mongolian,,default:simple,,,,noun,{}
+-,,Richtungsvektor-m.,german,,default:german,,,,,{}
+^,,чиглүүлэгч вектор,mongolian,,default:simple,,,,noun,{}
+-,,Richtungskosinus-m.,german,,default:german,,,,,{}
+^,,чиглүүлэгч косинус,mongolian,,default:simple,,,,noun,{}
+-,,Richtungsvektor einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулууны чиглүүлэгч вектор,mongolian,,default:simple,,,,noun,{}
+-,,Richtungsvektoren einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайн чиглүүлэгч өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Richtungswinkel eines Vektors-m.,german,,default:german,,,,,{}
+^,,векторын чиглүүлэгч өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Rollkurve-f.,german,,default:german,,,,,{}
+^,,ороомог муруй,mongolian,,default:simple,,,,noun,{}
+-,,Rotationsfläche-f.,german,,default:german,,,,,{}
+^,,эргэлтийн биеийн гадаргуу,mongolian,,default:simple,,,,noun,{}
+-,,Rückstellkraft-f.,german,,default:german,,,,,{}
+^,,буцаах хүч,mongolian,,default:simple,,,,noun,{}
+-,,Sattelpunkt-m.,german,,default:german,,,,,{}
+^,,"эмээлийн цэг, суудлын цэг",mongolian,,default:simple,,,,noun,{}
+-,,Satz des Pythagoras,german,,default:german,,,,,{}
+^,,Пифагорын теором,mongolian,,default:simple,,,,noun,{}
+-,,Satz von Steiner,german,,default:german,,,,,{}
+^,,Штайнерын  теором,mongolian,,default:simple,,,,noun,{}
+-,,Sättigungsfunktion-f.,german,,default:german,,,,,{}
+^,,хангах функц,mongolian,,default:simple,,,,noun,{}
+-,,Stammfunktion-f.,german,,default:german,,,,,{}
+^,,эх функц,mongolian,,default:simple,,,,noun,{}
+-,,Schaubild-n.,german,,default:german,,,,,{}
+^,,дүр зураг,mongolian,,default:simple,,,,noun,{}
+-,,Scheitelpunkte-Pl.,german,,default:german,,,,,{}
+^,,оройн цэгүүд,mongolian,,default:simple,,,,noun,{}
+-,,Scheitelgleichung einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын муруйн орой,mongolian,,default:simple,,,,noun,{}
+-,,Scheitelpunkt einer Ellipse-f.,german,,default:german,,,,,{}
+^,,эллипсийн оройн цэг,mongolian,,default:simple,,,,noun,{}
+-,,Scheitelpunkt einer Hyperbel-f.,german,,default:german,,,,,{}
+^,,параболын оройн цэг,mongolian,,default:simple,,,,noun,{}
+-,,Scheitelpunktsform einer Parabel-f.,german,,default:german,,,,,{}
+^,,параболын оройн цэг,mongolian,,default:simple,,,,noun,{}
+-,,Scheitelwert-m.,german,,default:german,,,,,{}
+^,,оройн утга,mongolian,,default:simple,,,,noun,{}
+-,,schiefer Wurf-m.,german,,default:german,,,,,{}
+^,,хазгай шидэлт,mongolian,,default:simple,,,,noun,{}
+-,,Schnittgerade zweier Ebenen-Pl.,german,,default:german,,,,,{}
+^,,2 хавтгайн огтлолын шулуун,mongolian,,default:simple,,,,noun,{}
+-,,Schnittmenge-f.,german,,default:german,,,,,{}
+^,,огтлолцлын олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Schwerpunkt einer Fläche-f.,german,,default:german,,,,,{}
+^,,гадаргуун хүндийн төв,mongolian,,default:simple,,,,noun,{}
+-,,Schwerpunkt einer Halbkreisfläche-f.,german,,default:german,,,,,{}
+^,,хагас тойргийн хүндийн төв,mongolian,,default:simple,,,,noun,{}
+-,,Schwerpunkt einer Halbkugel-m.,german,,default:german,,,,,{}
+^,,хагас бөмбөрцгийн хүндийн төв,mongolian,,default:simple,,,,noun,{}
+-,,Schwerpunkt eines Kegels-m.,german,,default:german,,,,,{}
+^,,конусын хүндийн төв,mongolian,,default:simple,,,,noun,{}
+-,,Schwerpunktsachse-f.,german,,default:german,,,,,{}
+^,,хүндийн төвийн тэнхлэг,mongolian,,default:simple,,,,noun,{}
+-,,Schwerpunktskoordinaten-Pl.,german,,default:german,,,,,{}
+^,,хүндийн төвийн координат,mongolian,,default:simple,,,,noun,{}
+-,,"Schwingkreis-m., elektrischer",german,,default:german,,,,,{}
+^,,"хэлбэлзлийн хүрээ, цахилгаан",mongolian,,default:simple,,,,noun,{}
+-,,Schwingungsamplitude-f.,german,,default:german,,,,,{}
+^,,хэлбэлзлийн давтамж,mongolian,,default:simple,,,,noun,{}
+-,,Sekante-f.,german,,default:german,,,,,{}
+^,,огтлогч,mongolian,,default:simple,,,,noun,{}
+-,,senkrechte Asymptote-f.,german,,default:german,,,,,{}
+^,,перпендукляр асимптот,mongolian,,default:simple,,,,noun,{}
+-,,Simpsonsche Formel-f.,german,,default:german,,,,,{}
+^,,Симпсоны томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Skalar-n.,german,,default:german,,,,,{}
+^,,скаляр,mongolian,,default:simple,,,,noun,{}
+-,,skalare Multiplikation zweier Vektoren-Pl.,german,,default:german,,,,,{}
+^,,2 векторын скаляр үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Skalarprodukt zweier Vektoren-Pl.,german,,default:german,,,,,{}
+^,,2 векторын скаляр үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Spaltenmatrix-f.,german,,default:german,,,,,{}
+^,,баганан матриц,mongolian,,default:simple,,,,noun,{}
+-,,Spaltenvektor-m.,german,,default:german,,,,,{}
+^,,баганан вектор,mongolian,,default:simple,,,,noun,{}
+-,,Spannung zwischen zwei Punkten-Pl.,german,,default:german,,,,,{}
+^,,2 цэгийн хоорондох хүчдэл,mongolian,,default:simple,,,,noun,{}
+-,,Spannungsarbeit an einer Feder-f.,german,,default:german,,,,,{}
+^,,пүршний ажлын хүчдэл,mongolian,,default:simple,,,,noun,{}
+-,,Spatprodukt-n.,german,,default:german,,,,,{}
+^,,холимог үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,"Spatprodukt, Berechnung-f.",german,,default:german,,,,,{}
+^,,"холимог үржвэр, бодолт",mongolian,,default:simple,,,,noun,{}
+-,,"Spatprodukt, Determinantendarstellung-f.",german,,default:german,,,,,{}
+^,,"холимог үржвэр, тодорхойлогч хэлбэр",mongolian,,default:simple,,,,noun,{}
+-,,Sprungfunktion-f.,german,,default:german,,,,,{}
+^,,тасралтгүй функц,mongolian,,default:simple,,,,noun,{}
+-,,spezielle binomische Reihen,german,,default:german,,,,,{}
+^,,тухайн биномын цуваа,mongolian,,default:simple,,,,noun,{}
+-,,spezielle Formen einer Geradengleichung-f.,german,,default:german,,,,,{}
+^,,шулууны тэгшитгэлийн хэлбэрүүд,mongolian,,default:simple,,,,noun,{}
+-,,spezielle Formen einer Parabelgleichung-f.,german,,default:german,,,,,{}
+^,,параболын тэгшитгэлийн хэлбэрүүд,mongolian,,default:simple,,,,noun,{}
+-,,spezielle Integralsubstitutionen-Pl.,german,,default:german,,,,,{}
+^,,орлуулгын аргаар,mongolian,,default:simple,,,,noun,{}
+-,,spezielle Logarithmen-Pl.,german,,default:german,,,,,{}
+^,,тухайн логарифм,mongolian,,default:simple,,,,noun,{}
+-,,Spiegelsymmetrie-f.,german,,default:german,,,,,{}
+^,,толин тэгш хэм,mongolian,,default:simple,,,,noun,{}
+-,,Sprungfunktion-f.,german,,default:german,,,,,{}
+^,,үсрэлтийн функц,mongolian,,default:simple,,,,noun,{}
+-,,Sprungunstetigkeit-f.,german,,default:german,,,,,{}
+^,,үсрэлтэт тасралт,mongolian,,default:simple,,,,noun,{}
+-,,Stammfunktion-f.,german,,default:german,,,,,{}
+^,,эх функц,mongolian,,default:simple,,,,noun,{}
+-,,Stammintegrale-Pl.,german,,default:german,,,,,{}
+^,,хүснэгтийн интегралууд,mongolian,,default:simple,,,,noun,{}
+-,,Standartmengen-Pl.,german,,default:german,,,,,{}
+^,,стандарт олонлогууд,mongolian,,default:simple,,,,noun,{}
+-,,Startwert-m.,german,,default:german,,,,,{}
+^,,анхны утга,mongolian,,default:simple,,,,noun,{}
+-,,statisches Moment einer Fläche-f.,german,,default:german,,,,,{}
+^,,гадаргуун статик момент,mongolian,,default:simple,,,,noun,{}
+-,,Steigung-f.,german,,default:german,,,,,{}
+^,,өсөлт,mongolian,,default:simple,,,,noun,{}
+-,,Schnittpunkt mit einer Ebene-f.,german,,default:german,,,,,{}
+^,,хавтгайтай огтлолцсон цэг,mongolian,,default:simple,,,,noun,{}
+-,,Schnittwinkel zweier Geraden-f.,german,,default:german,,,,,{}
+^,,хоёр шулууны хоорондох өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel-m.,german,,default:german,,,,,{}
+^,,шүргэгчийн өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel einer Geraden-f.,german,,default:german,,,,,{}
+^,,шулууны шүргэгчийн өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel einer Kurve in impliziter Form-f.,german,,default:german,,,,,{}
+^,,далд хэлбэрийн муруйн шүргэгчийн өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel einer Kurve in Parameterdarstellung-f.,german,,default:german,,,,,{}
+^,,параметр хэлбэрийн муруйн,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel einer Sekante-f.,german,,default:german,,,,,{}
+^,,огтлогчийн шүргэгчийн өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel einer Tangente-f.,german,,default:german,,,,,{}
+^,,шүргэгчийн өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Steigunggschema-n.,german,,default:german,,,,,{}
+^,,өсөлтийн схем,mongolian,,default:simple,,,,noun,{}
+-,,Steigungswinkel-m.,german,,default:german,,,,,{}
+^,,өсөлтийн өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,stetige Funktion-f.,german,,default:german,,,,,{}
+^,,тасралтгүй функц,mongolian,,default:simple,,,,noun,{}
+-,,Stetigkeit einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн тасралтгүй байх,mongolian,,default:simple,,,,noun,{}
+-,,Summenregel der Differentialrechnung-f.,german,,default:german,,,,,{}
+^,,дифференциал тооллын нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Summenregel der Integralrechnung-f.,german,,default:german,,,,,{}
+^,,интеграл тооллын нийлбэрийн дүрэм,mongolian,,default:simple,,,,noun,{}
+-,,Summenvektor-m.,german,,default:german,,,,,{}
+^,,нийлбэр вектор,mongolian,,default:simple,,,,noun,{}
+-,,Summenwert einer unendlichen Reihe-f.,german,,default:german,,,,,{}
+^,,төгсгөлгүй цувааны нийлбэр утга,mongolian,,default:simple,,,,noun,{}
+-,,Superposition gleichfrequenter,german,,default:german,,,,,{}
+^,,ижил давтамжтай хэлбэлзлийн суперпозиц,mongolian,,default:simple,,,,noun,{}
+-,,Schwingungen-pl,german,,default:german,,,,,{}
+^,,хэлбэлзлүүд,mongolian,,default:simple,,,,noun,{}
+-,,Superpositionsprinzip-n.,german,,default:german,,,,,{}
+^,,суперпозицийн зарчим,mongolian,,default:simple,,,,noun,{}
+-,,Tangens hyperbolicus,german,,default:german,,,,,{}
+^,,гиперболлог тангенс,mongolian,,default:simple,,,,noun,{}
+-,,Tangensfunktion-f.,german,,default:german,,,,,{}
+^,,тангенс функц,mongolian,,default:simple,,,,noun,{}
+-,,Tangente-f.,german,,default:german,,,,,{}
+^,,шүргэгч,mongolian,,default:simple,,,,noun,{}
+-,,Tangentengleichung-f.,german,,default:german,,,,,{}
+^,,шүргэгчийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Tangentenproblem-n.,german,,default:german,,,,,{}
+^,,шүргэгчийн бодлого,mongolian,,default:simple,,,,noun,{}
+-,,Taylor-Reihen-Pl.,german,,default:german,,,,,{}
+^,,Тейлорын цуваа,mongolian,,default:simple,,,,noun,{}
+-,,Taylorische Formel-f.,german,,default:german,,,,,{}
+^,,Тейлорын томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Teilmenge-f.,german,,default:german,,,,,{}
+^,,дэд олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Teilsumme-f.,german,,default:german,,,,,{}
+^,,дэд нийлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Temperaturverteilung längs eines Rohres,german,,default:german,,,,,{}
+^,,хоолойн дагуух дулааны тархалт,mongolian,,default:simple,,,,noun,{}
+-,,Thomsonsche Formel-f.,german,,default:german,,,,,{}
+^,,Томсоны томьёо,mongolian,,default:simple,,,,noun,{}
+-,,Tiefpunkt-m.,german,,default:german,,,,,{}
+^,,доод цэг,mongolian,,default:simple,,,,noun,{}
+-,,Trapezformel-f.,german,,default:german,,,,,{}
+^,,трапецын томьёо,mongolian,,default:simple,,,,noun,{}
+-,,trigonometrische Gleichungen-Pl.,german,,default:german,,,,,{}
+^,,тригонометрийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,triviale Lösung-f.,german,,default:german,,,,,{}
+^,,илэрхий шийдэл,mongolian,,default:simple,,,,noun,{}
+-,,Überlagerung gleichfrequenter Schwingungen-Pl.,german,,default:german,,,,,{}
+^,,ижил давтамжттай хэлбэлзлийн давхцал,mongolian,,default:simple,,,,noun,{}
+-,,Uhrzeigesinn-m.,german,,default:german,,,,,{}
+^,,цагийн зүүний дагуу,mongolian,,default:simple,,,,noun,{}
+-,,Umfang eines Kreises-m.,german,,default:german,,,,,{}
+^,,тойргын хүрээ,mongolian,,default:simple,,,,noun,{}
+-,,umkehrbare Funktion-f.,german,,default:german,,,,,{}
+^,,урвуу функц,mongolian,,default:simple,,,,noun,{}
+-,,Umkehrfunktion-f.,german,,default:german,,,,,{}
+^,,урвуу функц,mongolian,,default:simple,,,,noun,{}
+-,,unabhängig,german,,default:german,,,,,{}
+^,,"хамааралгүй, үл хамаарах",mongolian,,default:simple,,,,noun,{}
+-,,unabhängige Variable-f.,german,,default:german,,,,,{}
+^,,үл хамаарах хувьсагч,mongolian,,default:simple,,,,noun,{}
+-,,unabhängiges Differential-n.,german,,default:german,,,,,{}
+^,,үл хамаарах дифференциал,mongolian,,default:simple,,,,noun,{}
+-,,unbestimmter Ausdruck-m.,german,,default:german,,,,,{}
+^,,тодорхой бус интеграл,mongolian,,default:simple,,,,noun,{}
+-,,unbestimmtes Intagral-n.,german,,default:german,,,,,{}
+^,,тодорхой бус интеграл,mongolian,,default:simple,,,,noun,{}
+-,,unecht gebrochenrationale Funktion-f.,german,,default:german,,,,,{}
+^,,зөв биш бутархай рациональ функц,mongolian,,default:simple,,,,noun,{}
+-,,uneigentliche Integrale-Pl.,german,,default:german,,,,,{}
+^,,өргөтгөсөн интеграл,mongolian,,default:simple,,,,noun,{}
+-,,unendliche Folge-f.,german,,default:german,,,,,{}
+^,,төгсгөлгүй цуваа,mongolian,,default:simple,,,,noun,{}
+-,,unendliche Reihen-Pl.,german,,default:german,,,,,{}
+^,,төгсгөлгүй цуваа,mongolian,,default:simple,,,,noun,{}
+-,,ungerade Funktion-f.,german,,default:german,,,,,{}
+^,,сондгой функц,mongolian,,default:simple,,,,noun,{}
+-,,unendliches Interval-n.,german,,default:german,,,,,{}
+^,,төгсгөлгүй интервал,mongolian,,default:simple,,,,noun,{}
+-,,Unendlichkeitsstelle-f.,german,,default:german,,,,,{}
+^,,төгсгөлгүй тасралт,mongolian,,default:simple,,,,noun,{}
+-,,ungedämpfte elektrische Schwingung-f.,german,,default:german,,,,,{}
+^,,саараагүй цахилгаан хэлбэлзэл,mongolian,,default:simple,,,,noun,{}
+-,,ungerade Funktion-f.,german,,default:german,,,,,{}
+^,,сондгой функц,mongolian,,default:simple,,,,noun,{}
+-,,Ungleichung-f.,german,,default:german,,,,,{}
+^,,тэнцэтэгэл биш,mongolian,,default:simple,,,,noun,{}
+-,,Unstetigkeitsstelle-f.,german,,default:german,,,,,{}
+^,,тасралтын цэг,mongolian,,default:simple,,,,noun,{}
+-,,Untersumme-f.,german,,default:german,,,,,{}
+^,,дэд нийлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Ursprungshyperbel,german,,default:german,,,,,{}
+^,,гиперболын төв,mongolian,,default:simple,,,,noun,{}
+-,,Ursprungskreis-m.,german,,default:german,,,,,{}
+^,,тойргын төв,mongolian,,default:simple,,,,noun,{}
+-,,"Variable, abhängige",german,,default:german,,,,,{}
+^,,"хувьсагч, хамааралтай",mongolian,,default:simple,,,,noun,{}
+-,,Vektor-m.,german,,default:german,,,,,{}
+^,,вектор,mongolian,,default:simple,,,,noun,{}
+-,,Vektoralgebra-f.,german,,default:german,,,,,{}
+^,,вектор алгебр,mongolian,,default:simple,,,,noun,{}
+-,,"Vektoren, anti--parallele",german,,default:german,,,,,{}
+^,,"векторууд, эсрэг векторууд",mongolian,,default:simple,,,,noun,{}
+-,,vektorielle Adition-f.,german,,default:german,,,,,{}
+^,,векторыг нэмэх,mongolian,,default:simple,,,,noun,{}
+-,,Vektorkomponenten-Pl.,german,,default:german,,,,,{}
+^,,векторын компонент,mongolian,,default:simple,,,,noun,{}
+-,,Vektorkoordinaten-Pl.,german,,default:german,,,,,{}
+^,,вектор координатууд,mongolian,,default:simple,,,,noun,{}
+-,,Vektoroperaionen-Pl.,german,,default:german,,,,,{}
+^,,вектор дээрх үйлдлүүд,mongolian,,default:simple,,,,noun,{}
+-,,Vektorpolygon,german,,default:german,,,,,{}
+^,,векторын полигон,mongolian,,default:simple,,,,noun,{}
+-,,Vektorprodukt zweier Vektoren-Pl.,german,,default:german,,,,,{}
+^,,2 векторын вектор үржвэр,mongolian,,default:simple,,,,noun,{}
+-,,Vektorrechnung im 3-dimensionalen Raum-m.,german,,default:german,,,,,{}
+^,,3 хэмжээст огторгуйн вектор бодолт,mongolian,,default:simple,,,,noun,{}
+-,,Vektorrechnung von Anwendungen in der Geometrie-f.,german,,default:german,,,,,{}
+^,,геометр хэрэглээний вектор бодолт,mongolian,,default:simple,,,,noun,{}
+-,,Vereinigungsmenge-f.,german,,default:german,,,,,{}
+^,,нэгдлийн олонлог,mongolian,,default:simple,,,,noun,{}
+-,,Vertauschungsmenge der Integralrechnung-f.,german,,default:german,,,,,{}
+^,,интеграл бодолтын сэлгэх үйлдэл,mongolian,,default:simple,,,,noun,{}
+-,,Volumen eines Kugelabschnittes-m.,german,,default:german,,,,,{}
+^,,бөмбөрцгийн сегментийн эзлэхүүн,mongolian,,default:simple,,,,noun,{}
+-,,Volumen eines Rotationskörper-m.,german,,default:german,,,,,{}
+^,,эргэлтийн биеийн эзлэхүүн,mongolian,,default:simple,,,,noun,{}
+-,,waagerechte Tangente-f.,german,,default:german,,,,,{}
+^,,хэвтээ шүргэгч,mongolian,,default:simple,,,,noun,{}
+-,,waagerechter Wurf-m.,german,,default:german,,,,,{}
+^,,хэвтээ шидэлт,mongolian,,default:simple,,,,noun,{}
+-,,Wendepunkt-m.,german,,default:german,,,,,{}
+^,,нугаралтын цэг,mongolian,,default:simple,,,,noun,{}
+-,,Wendetangente-f.,german,,default:german,,,,,{}
+^,,нугаралтын шүргэгч,mongolian,,default:simple,,,,noun,{}
+-,,Wertebereich-m.,german,,default:german,,,,,{}
+^,,утгын муж,mongolian,,default:simple,,,,noun,{}
+-,,Wertebereich einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн утгын муж,mongolian,,default:simple,,,,noun,{}
+-,,Wertetabelle-f.,german,,default:german,,,,,{}
+^,,утгын хүснэгт,mongolian,,default:simple,,,,noun,{}
+-,,Wertevorrat einer Funktion-f.,german,,default:german,,,,,{}
+^,,функцийн утгын нөөц,mongolian,,default:simple,,,,noun,{}
+-,,Winkelfunktion-f.,german,,default:german,,,,,{}
+^,,триногометрийн функц,mongolian,,default:simple,,,,noun,{}
+-,,Wurzelfunktion-f.,german,,default:german,,,,,{}
+^,,язгуур функц,mongolian,,default:simple,,,,noun,{}
+-,,Wurzelgleichung-f.,german,,default:german,,,,,{}
+^,,-язгуурт тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Winkel zwischen zwei Vektoren-Pl.,german,,default:german,,,,,{}
+^,,2 векторын хоорондох өнцөг,mongolian,,default:simple,,,,noun,{}
+-,,Wurfparabel-f.,german,,default:german,,,,,{}
+^,,шидэлтийн парабол,mongolian,,default:simple,,,,noun,{}
+-,,Wurzelfunktion-f.,german,,default:german,,,,,{}
+^,,язгуур функц,mongolian,,default:simple,,,,noun,{}
+-,,Wurzelgleichungen-Pl.,german,,default:german,,,,,{}
+^,,язгуурт тэгшитлгэл,mongolian,,default:simple,,,,noun,{}
+-,,Wurzeln einer Gleichung-f.,german,,default:german,,,,,{}
+^,,тэгшитгэлийн язгуур,mongolian,,default:simple,,,,noun,{}
+-,,Zahl-f. Eulersche,german,,default:german,,,,,{}
+^,,Ейлерийн тоо,mongolian,,default:simple,,,,noun,{}
+-,,Zahlenfolge-f.,german,,default:german,,,,,{}
+^,,тоон дараалал,mongolian,,default:simple,,,,noun,{}
+-,,Zehnerlogartithmus-m.,german,,default:german,,,,,{}
+^,,10-тын логарфим,mongolian,,default:simple,,,,noun,{}
+-,,Zeigerdiagramm-n.,german,,default:german,,,,,{}
+^,,заалтын диаграмм,mongolian,,default:simple,,,,noun,{}
+-,,Zeilensummenprobe-f.,german,,default:german,,,,,{}
+^,,мөрийн нийлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Zeilenvektor-m.,german,,default:german,,,,,{}
+^,,мөрийн вектор,mongolian,,default:simple,,,,noun,{}
+-,,zeitliche Mittelwerte-f.,german,,default:german,,,,,{}
+^,,хугацааны дундаж утга,mongolian,,default:simple,,,,noun,{}
+-,,Zerfallgesetz-n.,german,,default:german,,,,,{}
+^,,задрах хууль,mongolian,,default:simple,,,,noun,{}
+-,,Zerlegung einen Polynoms in Linearfaktoren-Pl.,german,,default:german,,,,,{}
+^,,олон гишүүнтийг шугаман үржвэрээр задлах,mongolian,,default:simple,,,,noun,{}
+-,,Zerlegung eines Integrationsintervalls in Teilintervalle,german,,default:german,,,,,{}
+^,,-интегралын интервалыг хэсэгчлэн хуваах,mongolian,,default:simple,,,,noun,{}
+-,,Zielfunktion-f.,german,,default:german,,,,,{}
+^,,зорилгын функц,mongolian,,default:simple,,,,noun,{}
+-,,Zustandsgleichung eines idealen Gases,german,,default:german,,,,,{}
+^,,идеал хийн тэгшитгэл,mongolian,,default:simple,,,,noun,{}
+-,,Zwei-Punkte-Form einer Geraden-Pl.,german,,default:german,,,,,{}
+^,,шулууны 2-цэг-хэлбэр,mongolian,,default:simple,,,,noun,{}
+-,,Zykloide-f.,german,,default:german,,,,,{}
+^,,циклоид,mongolian,,default:simple,,,,noun,{}
+-,,zyklometrische Funktionen-Pl.,german,,default:german,,,,,{}
+^,,тригонометрийн урвуу функц,mongolian,,default:simple,,,,noun,{}

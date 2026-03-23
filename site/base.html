@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
   <meta charset="utf-8" />
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -36,7 +36,7 @@
     <header class="header">
       <div class="row">
         <div class="logo four columns">
-          <a href="/"><img src="/static/logo.svg?v={{ asset_ver }}" alt="{{ t(key="global.siteName") }}" /></a>
+          <a href="/" class="logo-link"><span class="logo-text">{{ t(key="global.siteName") }}</span></a>
           <h3 class="intro">
             {{ t(key="public.subTitle") }}
           </h3>
@@ -80,10 +80,6 @@
       {% endif %}
     </nav>
   </section>
-
-  <footer class="footer">
-    <a href="https://dict.press">Powered by dictpress</a>
-  </footer>
 </div><!-- container -->
 
 <form class="box form-comments" data-success="{{ t(key="public.suggestSubmitted") }}">

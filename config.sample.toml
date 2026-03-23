@@ -39,7 +39,7 @@ num_autocomplete_results = 10
 tokenizers_dir = "tokenizers"
 
 # Available dictionary pairs. [$FromLangName, $ToLangName] pairs from the languages defined below in [lang.*] keys.
-dicts = [["english", "english"]]
+dicts = [["german", "mongolian"]]
 
 
 ################################################################################
@@ -112,17 +112,28 @@ num_page_nums = 10
 
 ################################################################################
 
-[lang.english]
-name = "English"
+[lang.german]
+name = "Deutsch"
 
 # Format: "default:$lang" or "lua:filename.lua"
 # For "default", built-in languages are: simple, arabic, danish, dutch, english, finnish, french, german, greek, hungarian, italian, norwegian, portuguese, romanian, russian, spanish, swedish, tamil, turkish
 # Example: "default:english"
 # For 'lua': path to a Lua script in tokenizers_dir, eg: "lua:malayalam.lua"
+tokenizer = "default:german"
+
+[lang.mongolian]
+name = "Монгол"
+tokenizer = "default:simple"
+
+[lang.mongolian.types]
+noun = "Nomen"
+
+[lang.english]
+name = "Englisch"
 tokenizer = "default:english"
 
 [lang.english.types]
-noun = "Noun"
+noun = "Substantiv"
 verb = "Verb"
-adj = "Adjective"
+adj = "Adjektiv"
 adv = "Adverb"

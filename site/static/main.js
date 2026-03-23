@@ -196,7 +196,7 @@
             comments: txt.value
           })
         }).catch((err) => {
-          alert(`Error submitting: ${err}`);
+          alert(`Fehler beim Senden: ${err}`);
         });
 
         alert(form.dataset.success);
@@ -266,8 +266,9 @@
       e.preventDefault();
 
       const def = document.querySelector(`#${el.dataset.shareGuid} .def:first-child`);
+      const head = document.getElementById(el.dataset.shareGuid).dataset.head;
       const data = {
-        title: `${document.getElementById(el.dataset.shareGuid).dataset.head} ${def.dataset.lang} meaning`,
+        title: `${head} – Bedeutung (${def.dataset.lang})`,
         text: `${def.innerText}`,
         url: `${el.href}`,
       };
@@ -275,7 +276,7 @@
       try {
         await navigator.share(data);
       } catch (err) {
-        alert(`error sharing link: ${err?.message || err}`);
+        alert(`Fehler beim Teilen des Links: ${err?.message || err}`);
       }
     };
   });
